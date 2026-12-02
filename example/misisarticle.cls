@@ -1,1 +1,1 @@
-../misisarticle.cls
+./../misisarticle.cls

@@ -137,3 +137,4 @@ make example
 ## Лицензия
 
 Класс `misisarticle.cls` распространяется под [LPPL 1.3c](https://www.latex-project.org/lppl/). Текст лицензии — в файле `LICENSE`.
+
