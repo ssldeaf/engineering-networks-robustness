@@ -64,8 +64,21 @@ python study_v2/reproduce_v2.py --full --destination reproductions/new_run
 Для сборки прямо из Git достаточно включённых TEX/PDF-файлов:
 
 ```bash
-tectonic -o build article.tex
+mkdir -p build
+tectonic -o build --keep-logs article.tex
 ```
+
+Проверить наличие всех входных файлов и создать небольшой пакет для Overleaf
+можно без установки библиотек исследования:
+
+```bash
+python tools/prepare_article.py --output dist/misis-article.zip
+```
+
+Эти же действия доступны через `make article` и `make dist`. GitHub Actions
+проверяет комплект, собирает статью и сохраняет PDF и исходники Overleaf
+в артефактах [Build](https://github.com/ssldeaf/engineering-networks-robustness/actions/workflows/build.yml).
+Команда `make clean` сохраняет опубликованный `article.pdf` в корне.
 
 Либо загрузите пакет Overleaf и выберите XeLaTeX. Вёрстка основана на
 [шаблоне статьи НИТУ «МИСиС»](https://github.com/sadekovlar/misis-article-latex).

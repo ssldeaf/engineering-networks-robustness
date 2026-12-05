@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   latex:
     # Times New Roman и Courier New уже есть в образе Windows.
@@ -14,6 +17,9 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v5
+
+      - name: Check article inputs and prepare Overleaf sources
+        run: python tools/prepare_article.py --output dist/misis-article.zip
 
       - uses: wtfjoke/setup-tectonic@v4
         with:
@@ -53,8 +59,8 @@ jobs:
           EOF
           tectonic -o .ci-fontcheck .ci-fontcheck/fontcheck.tex
 
-      - name: Build template
-        run: mkdir -p build && tectonic -o build article.tex
+      - name: Build article
+        run: mkdir -p build && tectonic -o build --keep-logs article.tex
 
       - name: Build example
         if: always() && steps.fonts.outcome == 'success'
@@ -71,6 +77,14 @@ jobs:
         with:
           path: build/article.pdf
           archive: false
+
+      - name: Upload Overleaf sources
+        if: success()
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/misis-article.zip
+          archive: false
+          if-no-files-found: error
 
       - name: Upload example PDF
         if: always() && steps.fonts.outcome == 'success' && hashFiles('example/build/example.pdf') != ''
