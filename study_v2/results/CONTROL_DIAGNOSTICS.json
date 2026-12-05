@@ -1,0 +1,12 @@
+{
+  "cases": 44,
+  "general_family_graphs": 32,
+  "explicit_tree_controls": 12,
+  "repetitions": 100,
+  "reference_orders": 65536,
+  "reference_SE_max": 0.00016945256612885647,
+  "exploratory": true,
+  "zero_variance_cases": 4,
+  "timing_note": "Per-call process_time has insufficient resolution on this Windows host; these raw CPU times must not be used for speed comparisons. Quiet perf_counter batch timings are separate.",
+  "uncertainty_note": "Per-case intervals resample paired simulation repetitions, conditional on the fixed graph and the shared finite reference. They are descriptive and unadjusted, not population-level evidence."
+}

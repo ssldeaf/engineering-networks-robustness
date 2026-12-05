@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-05T13:49:30Z",
+  "confirmation_labels_open": false,
+  "sha256": {
+    "bootstrap_v2.py": "83bd600ca972507b1eed7cd278719fd782dffc76ea93496ab26677e38818cd5d",
+    "bounds.py": "c0c36c41b75a799da052d33d5e207d5f42396a19104c3d5124d78829e0da04cd",
+    "calibration_v2.py": "1516db9a9da657cb3d1714ecb17bae446cca6df5069ccad3576eaa3215f2cd91",
+    "data.py": "70c34844001014ee86b456494d71228d47a59e174bf862a9846f89f24b61622f",
+    "evaluate_locked.py": "dd84d999aeca05764f74d41e52699ee08075ab8ec4b84ffcba44cffc2f43a11e",
+    "external.py": "b3aa59f3a41e1773962f0082af4d46d883355d14c7f4c329f7285ffbaeeb8823",
+    "extra_audits_v2.py": "6ea0386925331788a6157bf770b1d113ed83b5fb5f211a8f9adb884846edab80",
+    "features.py": "ab28524aa596d76705eaa29cdc5e3bb946689c6aa99c2dafdf8f0aa6434fbfa4",
+    "fit_models_v2.py": "4ae531c68ec69fdd9d5b57f8b2af1f29fe7510cf5e1546da69b765dfe3dee90f",
+    "generators.py": "5e29b0c278d1b74da6a04a4762c20ba993ba98cca868c7196e616a6fbb850a50",
+    "integrity_v2.py": "141546d17bd9332e8a3da30d277c496ba9cff41237b6a4fd6b09267e50081d7f",
+    "meanfield_v2.py": "545beecde70b6e5e88c7a85f7f4cd6eb4a6e557d5e010eecb12e7e8f780b4079",
+    "numerical_audit_v2.py": "be076d0132ac3ce0cca89bf82362fac54f55755a329db67b5ad346d1db371744",
+    "pilot.py": "6c737c91f9e369056042c3d4426d49949fe8b1ed0411fc0d49adfc7a1e22754a",
+    "postlock.py": "6e0096597ff22cc830ae8c5051e6fd3f52210f26b83cb5f06de08be1f5282fe8",
+    "root_stability.py": "663339e67fcd8b4fd5596907d7f985e7a30db699c0ac291b1ea35eff727f7156",
+    "sensitivity_v2.py": "06a73f4fe7b705de0857e8cbff6e1614ac9f953f415a693416583d2692405a59",
+    "summarise_v2.py": "1ff9da4c1b978b4e2e29d4af42036ee2b7cc14da7dfb621f9d3ee259ec958caa",
+    "test_bounds.py": "4d663089cc5491cce5cdba15dd40a9a1f03441231e9dd9a821734dfc18843028",
+    "test_features.py": "0879684697226bf9bc0ee400d5b919d83ba601f4a7d575c6a965e20d421a41cc",
+    "test_meanfield.py": "274b5ecb8be1a14a91ec4d7ce9f51c22c89a2ba263c1569a5128bf289ebc3cae",
+    "validate_inputs_v2.py": "7ea096e8e0d45d16a033bb346aa44857587ae4f7690af01eaa5a24119f7da151",
+    "PROTOCOL.txt": "d9fb4375aa9609ec989167c89e95e496f47aabd69c40fcf508d7c482cb2321a2",
+    "ADDITIONS_V2.txt": "c5ce073a6a783f63d235da77fd52286e38fbc29b10ea111294011a3b03e9306b"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "2.1",
+  "tag": "paper-v2.1-review",
+  "date": "2026-12-05",
+  "repository": "https://github.com/ssldeaf/engineering-networks-robustness",
+  "scope": "Editorial revision following peer review; no new model fitting or simulated observations",
+  "unchanged_numeric_sha256": {
+    "model_summary.csv": "b903a52607e871df14efa9c80d99aff420d2175773d405a3056ca28a09013bae",
+    "confirmation_contrasts.csv": "3c61a30091efeca5150e461ff5cd929f4f265a25d28773c2b353bde89af33ceb",
+    "baseline_summary.csv": "e31fcead722ca87d6e3c5ef8de997c964133ad6f065a6ef1ce7f70bbe3b9d94d",
+    "refit_effects.npy": "664929e69d7e7aae45cd88ab2a7900a6b1a50dd6d79d63ddf0a8179ec25fec12",
+    "MODEL_LOCK.json": "76af44cf250d42cb1cc97f65eabd1d20538374ea6aa8e5a541795866ca3347ab",
+    "confirmation_predictions.csv": "ed5dd4997956399420a50c49ab7060b64a35311d35bf3aeaf89fc531e6372033"
+  }
+}

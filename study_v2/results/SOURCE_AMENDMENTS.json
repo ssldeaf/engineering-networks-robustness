@@ -1,0 +1,31 @@
+[
+  {
+    "file": "meanfield_v2.py",
+    "previous": "545beecde70b6e5e88c7a85f7f4cd6eb4a6e557d5e010eecb12e7e8f780b4079",
+    "current": "7f7e1cf013c4b15d5bd25c2b96a10bed7f0cb25a4b24de565f9f526109048dd3",
+    "modified_utc": "2026-12-05T14:00:51.943885+00:00",
+    "reason": "Analytically deflate the known PGF root u=1 to prevent near-critical cancellation; tested on regular-graph exact solution before model lock"
+  },
+  {
+    "file": "test_meanfield.py",
+    "previous": "274b5ecb8be1a14a91ec4d7ce9f51c22c89a2ba263c1569a5128bf289ebc3cae",
+    "current": "68b692c82233d35b74f9d7be59d020c6f5b6b9ca453d4d5bf9626916adfa4842",
+    "modified_utc": "2026-12-05T14:00:52.119757+00:00",
+    "reason": "Add near-critical analytic case"
+  },
+  {
+    "file": "extra_audits_v2.py",
+    "previous": "6ea0386925331788a6157bf770b1d113ed83b5fb5f211a8f9adb884846edab80",
+    "current": "6fd1f0008af0dcfdbe55b21d04095708a566b15351b83aba6ec55cef97becfe5",
+    "modified_utc": "2026-12-05T14:08:44.443709+00:00",
+    "reason": "Skip an already computed identical secondary mean-field table"
+  },
+  {
+    "file": "extra_audits_v2.py",
+    "previous": "6fd1f0008af0dcfdbe55b21d04095708a566b15351b83aba6ec55cef97becfe5",
+    "current": "e0957e96780e12ac240c484d7152a134dc162e0bf99c1073b2e9605c25820ab5",
+    "observed_utc": "2026-12-05T14:58:43.906794+00:00",
+    "file_modified_utc": "2026-12-05T14:22:53.060078+00:00",
+    "reason": "Dependency-race fix: wait for each cohort CSV before its secondary mean-field calculation; skip already complete identical audits on resume. No feature, model, or target calculation changed. Recorded during final source-chain review."
+  }
+]

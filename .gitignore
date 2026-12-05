@@ -18,9 +18,25 @@ example/build/*
 dist/
 
 # OS / editor
+!figures/*.pdf
+!research/figures/*.pdf
+!structural_research/results/*.pdf
+!study_v2/results/*.pdf
+/study_v2/results/render/
+/study_v2/results/mpl_cache/
+/study_v2/reproductions/
+/structural_research/intermediate_correlated_streams/
+/structural_research/results/render/
+/structural_research/results/mpl_cache/
+/research/inputs/inp/
+**/__pycache__/
+**/.pytest_cache/
+/research/vendor/results/
+/research/vendor/real_B/
 .DS_Store
 *.swp
 *~
 .idea/
 .vscode/
 
+!/article.pdf

@@ -1,0 +1,32 @@
+CURRENT MANUSCRIPT: feature-utility editorial focus,5December2026.
+
+Root article.tex / build/article.pdf now titled: Fractal and persistent features
+in forecasting structural network disintegration (Russian). Eight pages.
+Explanation of descriptor utility added from EXISTING results: full cover block
+reduces observed large-cohort MAE by21.1% forRidge and12.8% forHGB vsA0; these
+comparisons are descriptive. CurrentTDA reduces control Ridge MAE by11.1% vsT1,
+positive effect supported by both original interval checks. Family means improve
+in8/8 families descriptively; not eight new significant effects. Mechanistic
+nonlinear-feature explanation is a hypothesis, not a causal result. History
+effect remains unsupported, HGB operational gains not all excluded.
+
+No new simulations, model fits, numerical reference calculations or significance
+tests were run for this edit. User deferred stronger bounds and hydraulic work
+to laterNIR work and requested focus on the article. All original numerical CSVs
+remain byte-identical; EDITORIAL_FOCUS_AUDIT.json records checks. Existing proof
+moved byte-identically to appendix. Eighteen sources in order of first citation,
+including Giudicianni2021 on fractal WDN vulnerability.
+
+480 development,192 confirmation,72 strict-size,36 engineering topologies;
+32 locked fits; all200 paired refits remain complete. Previous14 kernel tests
+remain valid; saved-result verifier has2657 checks. Final eight-page PDF rendered
+and inspected, no overfull boxes, undefined references, missing characters,
+replacement characters or prose em dashes. All16 DOI link targets validated.
+Self-assessment remains8/10 overall, novelty5/10; editing alone did not regrade it.
+
+New helper feature_interpretation.py reads saved summaries; publication_v2.py
+regenerates discussion_text.tex and cover_parts_table.tex plus traceable JSON.
+Earlier article/generator preserved in editorial_snapshot_before_feature_focus_2026-12-05
+outside study_v2. Reproduce_v2.py remains quick/fresh-full replay entry point;
+package_v2.py produces verified full ZIP and small Overleaf source ZIP.
+No remote publication and no modification to submitted NIR6.

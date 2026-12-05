@@ -1,0 +1,6 @@
+# Preserve the exact bytes used by the frozen research hashes.
+/study_v2/** -text
+/structural_research/** -text
+/reproducibility/** -text
+/article.tex -text
+/misisarticle.cls -text

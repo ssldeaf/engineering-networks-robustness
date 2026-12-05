@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": 2657,
+  "models": 32,
+  "development": 480,
+  "confirmation": 192,
+  "large": 72,
+  "engineering": 36,
+  "refits": 200,
+  "primary_contrasts": 8,
+  "scope": "Saved-result consistency and executable safeguards; local logs/hashes are not externally timestamped or tamper-proof."
+}

@@ -1,0 +1,23 @@
+{
+  "vertices": 32,
+  "remaining_failure_units": 34,
+  "failure_law": "uniform_edge_deletion_without_replacement",
+  "target": "mean_future_largest_component_fraction_fixed_n",
+  "continuations": 32,
+  "seed": 4301,
+  "analytic_lower": 0.19907411126965358,
+  "analytic_upper": 0.5441176470588235,
+  "mc_mean": 0.31689453125,
+  "projected_estimate": 0.31689453125,
+  "mc_standard_error": 0.00565600356824515,
+  "fixed_budget_confidence": 0.95,
+  "confidence_method": "Hoeffding intersected with analytic bounds",
+  "confidence_interval": [
+    0.19907411126965358,
+    0.4400241538503023
+  ],
+  "interval_conflict": false,
+  "hydraulic_quantity": false,
+  "input": "engineering-networks-robustness\\study_v2\\inputs\\inp\\hanoi.inp",
+  "self_loops_removed": []
+}

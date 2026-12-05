@@ -1,0 +1,16 @@
+Before opening confirmation labels, three secondary diagnostics were added:
+1. Independent 16384-order reference on the first 4 G0 of each confirmation
+   family (32 graphs), chosen by ID, no error-based selection.
+2. Four independent root-priority encodings on the same 32 graphs, using frozen
+   models without refit. Covering priorities and physical failures unchanged.
+3. Componentwise degree-PGF mean-field baseline, with raw and bound-projected
+   estimates. Uses 129 retention probabilities and interpolation over all future
+   edge counts; this is an asymptotic approximation, not an exact finite-graph
+   target. Locally tree-like/uncorrelated assumptions may fail on spatial and
+   hierarchical graphs. No feature or hyperparameter is selected by this result.
+
+The strict-size FLOWER input file was regenerated to match the protocol's new
+base generation 6 before any strict-size features or labels. The pre-fit graph
+file had mistakenly retained generation 5 despite the corrected generator code.
+Old/new hashes and reason are in LARGE_COHORT_AMENDMENT.json. No development or
+confirmation graph changed, and the final model lock records corrected hashes.

@@ -1,0 +1,124 @@
+..............                                                           [100%]
+14 passed in 7.79s
+
+RUN summarise_v2.py
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:74: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d['bound_midpoint']=(d.lower+d.upper)/2
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:74: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d['bound_midpoint']=(d.lower+d.upper)/2
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:74: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d['bound_midpoint']=(d.lower+d.upper)/2
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\summarise_v2.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for m in ('mc1','mc8','mc32'):d[m+'_bounded']=np.clip(d[m],d.lower,d.upper)
+mode            CONFIRMATION        CV  EXTERNAL     LARGE       LFO
+model features                                                      
+HGB   A0            0.007824  0.008313  0.024187  0.030455  0.026999
+      B2            0.008312  0.008654  0.025479  0.026570  0.041374
+      C_H           0.007564  0.008332  0.024416  0.030196  0.029127
+      D2            0.007856  0.008388  0.024674  0.030613  0.029068
+      ECC           0.008721  0.008605  0.022927  0.035448  0.027908
+      F1            0.007917  0.008491  0.024712  0.028856  0.033739
+      F2            0.008199  0.008654  0.025632  0.026572  0.042783
+      F3            0.007963  0.008682  0.025493  0.026267  0.042829
+      F4            0.007998  0.008726  0.026794  0.026604  0.043078
+      J0            0.008870  0.008738  0.028280  0.033612  0.037499
+      J1            0.008846  0.008831  0.028410  0.033630  0.037249
+      ROOT          0.007911  0.008283  0.023609  0.035877  0.027058
+      T1            0.007805  0.008401  0.024004  0.029152  0.031683
+      T2            0.008330  0.008427  0.023514  0.036317  0.028037
+      T3            0.008230  0.008441  0.023249  0.035956  0.028197
+      T4            0.008221  0.008475  0.023185  0.036507  0.029263
+Ridge A0            0.009583  0.009263  0.051064  0.021815  0.035645
+      B2            0.009243  0.009098  0.049859  0.019482  0.037113
+      C_H           0.009553  0.009168  0.051993  0.021718  0.036275
+      D2            0.009459  0.009106  0.049720  0.019711  0.030269
+      ECC           0.008241  0.008408  0.048139  0.026283  0.039323
+      F1            0.009260  0.009269  0.048990  0.019061  0.037355
+      F2            0.009103  0.009066  0.047985  0.017222  0.033939
+      F3            0.009093  0.009023  0.049609  0.017840  0.035773
+      F4            0.009067  0.009074  0.049403  0.017786  0.039601
+      J0            0.007549  0.007823  0.046652  0.023115  0.038169
+      J1            0.007471  0.007930  0.047323  0.021918  0.038286
+      ROOT          0.008155  0.008435  0.048918  0.024558  0.044451
+      T1            0.008973  0.008969  0.048390  0.027506  0.042638
+      T2            0.007976  0.008189  0.048663  0.023119  0.045393
+      T3            0.007855  0.008138  0.048059  0.022062  0.042129
+      T4            0.007829  0.008368  0.047250  0.023669  0.044029
+model baseline addition     delta  fixed95_low  fixed95_high  fixed_simultaneous_low  fixed_simultaneous_high  refit95_low  refit95_high  refit_max_low  refit_max_high  refit_bias  refit_SD   margin  joint_positive                     operational_status
+Ridge       F1       F2  0.000156    -0.000020      0.000336               -0.000096                 0.000405    -0.000162      0.000381      -0.000352        0.000665   -0.000014  0.000150 0.000926           False gain_of_operational_size_not_supported
+Ridge       F3       F4  0.000026    -0.000140      0.000188               -0.000202                 0.000241    -0.000433      0.000243      -0.000554        0.000606   -0.000053  0.000171 0.000926           False gain_of_operational_size_not_supported
+Ridge       T1       T2  0.000997     0.000693      0.001297                0.000580                 0.001403     0.000485      0.001391       0.000165        0.001829   -0.000069  0.000245 0.000926            True                              uncertain
+Ridge       T3       T4  0.000026    -0.000110      0.000165               -0.000160                 0.000223    -0.000338      0.000562      -0.000810        0.000862    0.000058  0.000247 0.000926           False gain_of_operational_size_not_supported
+  HGB       F1       F2 -0.000282    -0.000606      0.000058               -0.000730                 0.000174    -0.001418      0.000364      -0.001844        0.001280   -0.000126  0.000461 0.000831           False                              uncertain
+  HGB       F3       F4 -0.000034    -0.000278      0.000215               -0.000373                 0.000309    -0.000575      0.000465      -0.000956        0.000887    0.000003  0.000272 0.000831           False                              uncertain
+  HGB       T1       T2 -0.000524    -0.001572      0.000303               -0.002081                 0.000567    -0.001882      0.001837      -0.003671        0.002622    0.000380  0.000928 0.000831           False                              uncertain
+  HGB       T3       T4  0.000010    -0.000191      0.000207               -0.000270                 0.000277    -0.000590      0.000351      -0.000851        0.000870   -0.000104  0.000254 0.000831           False                              uncertain
+      cohort            method      MAE
+confirmation    bound_midpoint 0.092500
+confirmation         current_s 0.522431
+confirmation               mc1 0.014837
+confirmation       mc1_bounded 0.014837
+confirmation              mc32 0.002851
+confirmation      mc32_bounded 0.002851
+confirmation               mc8 0.005685
+confirmation       mc8_bounded 0.005685
+confirmation         meanfield 0.077024
+confirmation meanfield_bounded 0.077024
+ development    bound_midpoint 0.088298
+ development         current_s 0.531008
+ development               mc1 0.016361
+ development       mc1_bounded 0.016361
+ development              mc32 0.002870
+ development      mc32_bounded 0.002870
+ development               mc8 0.005844
+ development       mc8_bounded 0.005844
+ development         meanfield 0.078149
+ development meanfield_bounded 0.078149
+    external    bound_midpoint 0.074517
+    external         current_s 0.420590
+    external               mc1 0.012849
+    external       mc1_bounded 0.012849
+    external              mc32 0.002734
+    external      mc32_bounded 0.002734
+    external               mc8 0.004848
+    external       mc8_bounded 0.004848
+    external         meanfield 0.052012
+    external meanfield_bounded 0.047696
+       large    bound_midpoint 0.103720
+       large         current_s 0.553558
+       large               mc1 0.010570
+       large       mc1_bounded 0.010570
+       large              mc32 0.001989
+       large      mc32_bounded 0.001989
+       large               mc8 0.003880
+       large       mc8_bounded 0.003880
+       large         meanfield 0.106703
+       large meanfield_bounded 0.106703
+RUN secondary_analysis.py
+C:\Users\������������\Desktop\���\v2_replay_check_20261205\study_v2\secondary_analysis.py:29: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  b=ref.assign(ae=abs(ref.y-ref[method])).groupby('graph').ae.mean()
+{'MC_adjusted_comparisons': 64, 'MC8_positive': 32, 'numerical_reference_comparisons': 16, 'priority_encodings': 4, 'interpretation': 'Secondary fixed-model diagnostics; not training-uncertainty intervals.'}
+RUN control_analysis.py
+{'cases': 44, 'general_family_graphs': 32, 'explicit_tree_controls': 12, 'repetitions': 100, 'reference_orders': 65536, 'reference_SE_max': 0.00016945256612885647, 'exploratory': True, 'zero_variance_cases': 4, 'timing_note': 'Per-call process_time has insufficient resolution on this Windows host; these raw CPU times must not be used for speed comparisons. Quiet perf_counter batch timings are separate.', 'uncertainty_note': 'Per-case intervals resample paired simulation repetitions, conditional on the fixed graph and the shared finite reference. They are descriptive and unadjusted, not population-level evidence.'}
+RUN control_report.py
+Exploratory control-variate report generated
+RUN publication_v2.py
+V2 manuscript and figures generated
+RUN verify_v2.py
+{'status': 'PASS', 'checks': 2657, 'models': 32, 'development': 480, 'confirmation': 192, 'large': 72, 'engineering': 36, 'refits': 200, 'primary_contrasts': 8, 'scope': 'Saved-result consistency and executable safeguards; local logs/hashes are not externally timestamped or tamper-proof.'}

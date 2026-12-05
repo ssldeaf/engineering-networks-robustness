@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-05T14:07:16Z",
+  "operational_margin": {
+    "Ridge": 0.0009263063034877808,
+    "HGB": 0.0008312957305811449
+  },
+  "models": {
+    "HGB_A0.joblib": "c108f968a7e4b33df6e63b7d06567f793754dbedc7041808b4e0d55269b8b56f",
+    "HGB_B2.joblib": "9a22d7b8d627eda8c3ecffaca739e480952d73d7ff085a2bcbe69a9df27b6452",
+    "HGB_C_H.joblib": "a86e7fbdeb34a798e45a0e0259c57939ec2b70ac8097efa21daca884cb2b1253",
+    "HGB_D2.joblib": "0984ac93adfc427750f36cfe8d54134644149726be90027ba4b1d050141d9e57",
+    "HGB_ECC.joblib": "97986f5445efbe1d0e03a8ad9846cb938a53350ee78210cb5ec258c5164d60bd",
+    "HGB_F1.joblib": "1cd51234b3de05fa5ad2f24795871d8b1b6e0c13714450c148a76211308924eb",
+    "HGB_F2.joblib": "ac3638b22ab15dd5ad8a20f4270ae77c0c701cdb683531f8d5223398769e830c",
+    "HGB_F3.joblib": "eb09ab71444b8b8ee142614e8fced80ae29f12f14c4cafe43bd6bdf622e8b687",
+    "HGB_F4.joblib": "0fe3d60d565121a204917c4abe5b08b55bcb3d319c53552121fec24fcc2872ca",
+    "HGB_J0.joblib": "551e95521ba95943f7820c82598c76181a418a5920b85dd6c8cd986792827758",
+    "HGB_J1.joblib": "0514b26c429ec1f742152921372fa89e8107944070d8568a9db65481677ee919",
+    "HGB_ROOT.joblib": "d767d56dfc811ad948e6e5ecc9502cfbbeb2597863469f84038c6d270b2e82b7",
+    "HGB_T1.joblib": "07b1766f680d22f5f7816f551596cc6f4f9490f4730d9d290cba8ddc47df0e18",
+    "HGB_T2.joblib": "f1ba29e667ce77f16d8ec305f90388dc33e63c7aed578f981c8407b8a26ea6fb",
+    "HGB_T3.joblib": "82c96790b0418fba11776e3f789b8ba1f14c93771cc9466b21853009e9270d82",
+    "HGB_T4.joblib": "d399f1efb9011bd9bcf7ad3b4334df2f83aa2603a94406e4b775f76d763fdbbb",
+    "Ridge_A0.joblib": "1671e31c567967384685b215555c7ad05459d599c1ed6c528b16a347a5bf0895",
+    "Ridge_B2.joblib": "bdd7020c92dc81a2a1b38f62c5a0b6067a156e647613aa2fb9eeaefed69d0e97",
+    "Ridge_C_H.joblib": "f655aac9c5faf5e90beb96a8cfb9633afab256fbcf67bc9169deb9f0fef52c7f",
+    "Ridge_D2.joblib": "01d43288379ae385e0f7dd2f2f7b3c730b8257844400f0f5a42e7abb1809c191",
+    "Ridge_ECC.joblib": "f4f236206ceb2cfec13041cb844a00d6e8e90c24ab0ee100d7c402d665557922",
+    "Ridge_F1.joblib": "51f83559b56c5912aea7109b60bfc719f14b3f946ff6b619214c743622e8ed5d",
+    "Ridge_F2.joblib": "c1235d5fd60e7bfdd8320b53710ec78f675d49118c498c47afc95a2087b83c28",
+    "Ridge_F3.joblib": "ab3654de54ca0e677fa99d7b3acb4490abf9ba40ccde5489ec21b4bd297b4d67",
+    "Ridge_F4.joblib": "88e21fb97a383e5e157aa3455832cd627e9471e049c7adb76eda6a4d8c63bb24",
+    "Ridge_J0.joblib": "dd23ff85a7430b91022baad5ef972b2ca525d464e4873ca074d816fb9e27ccc2",
+    "Ridge_J1.joblib": "e78e0ab287c8821a07e52a81cc1614d2cb01ad074da3cc74891e531a9efbc20f",
+    "Ridge_ROOT.joblib": "c9e168bc2f72b50be737ad30baa4fa0c0441d910a6a840cc76b8828476cf0543",
+    "Ridge_T1.joblib": "a8438fd919896bbb91ec2665e45affa7fcabf1a01b54bbc6bc1084c88a322c4c",
+    "Ridge_T2.joblib": "7cc3d2d331bc698f4f4bd819174acfd25ba041f9e469af5cec0f2370c95264db",
+    "Ridge_T3.joblib": "945d0244612a2c686b90c5fc170480ef44ae7c2041e267fb178f6336af16a719",
+    "Ridge_T4.joblib": "ae814f9d861411d998ea247170b56232eec928e9816e0894898d2a1f4e089356"
+  },
+  "inputs": {
+    "confirmation_graphs.json": "da8ddda540a023f00c9c997a4edaa5d0fb5a5276eea50325d3a554b83ab6f309",
+    "development_graphs.json": "5435dccbb63b75ae86bb1bb77eccf5e2c27e4d4dfa9dbba5c028065d4488d823",
+    "external_graphs.json": "432068dd47901706c7087075a79b0aea96a830c5dffde159caa5efc4018ea339",
+    "large_graphs.json": "f81f76c162b556bcc8cf11c838d371851147d28722e2497eee8ff9d035f1c0d2"
+  }
+}

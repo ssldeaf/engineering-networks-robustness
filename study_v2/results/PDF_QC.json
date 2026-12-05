@@ -1,0 +1,25 @@
+{
+  "automated_status": "PASS",
+  "pages": 9,
+  "pdf_sha256": "e66ca8147c06ee17700aa6badfaea67740eea6b75c1782be6647d8e8f96cefcb",
+  "log_checks": {
+    "overfull": 0,
+    "undefined_reference": 0,
+    "undefined_control": 0,
+    "missing_character": 0
+  },
+  "visual_status": "PASS",
+  "visual_reviewer": "assistant, not an independent reviewer",
+  "visually_inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "scope": "All final pages inspected at reading size; tables, equations and permanent version link checked."
+}

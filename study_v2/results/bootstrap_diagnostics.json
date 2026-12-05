@@ -1,0 +1,8 @@
+{
+  "replicates": 200,
+  "critical_max": 3.3893789666530565,
+  "max_quantile_odd": 3.2761422670245994,
+  "max_quantile_even": 3.1925803658851026,
+  "conditional_fixed_families": true,
+  "finite_sample_coverage_guaranteed": false
+}

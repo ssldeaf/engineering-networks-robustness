@@ -1,0 +1,17 @@
+{
+  "scope": "Editorial interpretation of saved results; no new simulations, fitting or significance tests",
+  "current_TDA_Ridge_relative_MAE_reduction_percent": 11.112086028993112,
+  "current_TDA_Ridge_effect_joint_positive": true,
+  "descriptive_large_cover_relative_MAE_reduction_percent": {
+    "Ridge": 21.055313588538606,
+    "HGB": 12.751079275926198
+  },
+  "descriptive_Ridge_TDA_family_mean_improvements": 8,
+  "families": 8,
+  "causal_mechanism_established": false,
+  "sources": {
+    "model_summary.csv": "b903a52607e871df14efa9c80d99aff420d2175773d405a3056ca28a09013bae",
+    "family_errors.csv": "125eb42cdf0cfde3b9be1ab02ad63210e7409181900cd88d779864ffe890cb8c",
+    "confirmation_contrasts.csv": "3c61a30091efeca5150e461ff5cd929f4f265a25d28773c2b353bde89af33ceb"
+  }
+}
