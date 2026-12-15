@@ -3,7 +3,7 @@
   "automated_status": "PASS",
   "visual_status": "PASS",
   "pages": 10,
-  "pdf_sha256": "49b2da034cf92e3d0a10193b8541dcaa8afce836daddd0bb3aa894bfa85005ac",
+  "pdf_sha256": "3b5b80078f74cd80ecd1b0c72f767426bddca4b27be8d47d0a273f8e1e592509",
   "visually_inspected_pages": [
     1,
     2,
@@ -31,5 +31,8 @@
     "kernel_tests": 14,
     "consistency_checks": 2657
   },
-  "limitations": "Contradictory checklist requirements are documented in the review. No unconditional compliance claim."
+  "limitations": "Contradictory checklist requirements are documented in the review. No unconditional compliance claim.",
+  "editorial_version": "2.3",
+  "table_numbering": "Arabic 1-5; final checklist criterion",
+  "visual_evidence": "All ten article pages inspected in rendered contact sheets; no clipping or overlap"
 }
