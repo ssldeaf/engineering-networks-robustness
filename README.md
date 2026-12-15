@@ -2,15 +2,17 @@
 
 С. С. Леликов; научный руководитель В. В. Шихеева, НИТУ «МИСиС».
 
-Версия **2.1 от 5 декабря 2026 года**, исправленная по рецензии.
-Фиксированная версия: [paper-v2.1-review](https://github.com/ssldeaf/engineering-networks-robustness/tree/paper-v2.1-review).
+Редакция **2.2 от 15 декабря 2026 года**, исправленная по чек-листу МИСиС.
+Численные результаты исследования V2 сохранены без изменений.
+Фиксированная версия: [paper-v2.2-misis](https://github.com/ssldeaf/engineering-networks-robustness/tree/paper-v2.2-misis).
 
 - [Статья PDF](article.pdf) и [LaTeX-исходник](article.tex).
-- [Полный комплект исследования](reproducibility/ARTICLE_V2_1_REVIEW.zip), включая исходные INP, модели, прогнозы и все 200 повторных обучений.
-- [SHA256 архива](reproducibility/ARTICLE_V2_1_REVIEW.sha256.txt).
-- [Исходники для Overleaf](reproducibility/ARTICLE_V2_1_OVERLEAF.zip).
+- [Полный комплект исследования](reproducibility/ARTICLE_V2_2_MISIS.zip), включая исходные INP, модели, прогнозы и все 200 повторных обучений.
+- [SHA256 архива](reproducibility/ARTICLE_V2_2_MISIS.sha256.txt).
+- [Исходники для Overleaf](reproducibility/ARTICLE_V2_2_OVERLEAF.zip).
 - [Протокол и команды воспроизведения](study_v2/README.txt).
-- [Изменения по замечаниям рецензента](study_v2/REVIEW_RESPONSE.txt).
+- [Правки по чек-листу и решения противоречий](study_v2/MISIS_FORMAT_REVIEW.md).
+- [Прежние правки по рецензии](study_v2/REVIEW_RESPONSE.txt).
 - [Численные пределы восьми интервалов](study_v2/results/confirmation_contrasts.csv).
 
 Полный архив и пакет Overleaf имеют разное назначение: второй содержит материалы
@@ -84,3 +86,15 @@ python tools/prepare_article.py --output dist/misis-article.zip
 [шаблоне статьи НИТУ «МИСиС»](https://github.com/sadekovlar/misis-article-latex).
 Доказательства вспомогательных границ находятся в приложении статьи.
 Новые формулы описания метода и таблица интервалов не меняют исходные расчёты V2.
+
+## Редакция 2.2
+
+Статья содержит обязательные разделы, пять таблиц и три рисунка. Класс побайтно
+совпадает с официальным шаблоном. Таблицы имеют римские номера согласно классу;
+оговорки о неопределённости сохранены. URL кода и данных перенесены в литературу.
+Сравнения и интервалы не пересчитывались ради оформления. Проверка сохранённых
+результатов: 14 тестов и 2657 проверок согласованности; PDF просмотрен постранично.
+
+Предыдущий комплект сохранён в теге [paper-v2.1-review](https://github.com/ssldeaf/engineering-networks-robustness/tree/paper-v2.1-review).
+В main находится архив текущей редакции. Для воспроизведения версии 2.2 следует
+использовать её полный архив, включающий исправленный генератор текста.

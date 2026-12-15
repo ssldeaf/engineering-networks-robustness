@@ -3,6 +3,11 @@ import json
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 if __name__=='__main__':
+    current=HERE/'README_PUBLICATION.md'
+    if current.exists():
+        (HERE.parent/'README.md').write_bytes(current.read_bytes())
+        print('Repository README restored from current publication snapshot')
+        raise SystemExit(0)
     record=json.loads((HERE/'results/REASSESSMENT.json').read_text(encoding='utf-8'))
     numbers=json.loads((HERE/'results/paper_numbers.json').read_text())
     interpretation=json.loads((HERE/'results/FEATURE_INTERPRETATION.json').read_text())

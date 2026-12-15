@@ -219,6 +219,8 @@ def main():
         raise RuntimeError('article.tex changed outside the generator; preserve and reconcile it before replacing the root manuscript')
     shutil.copyfile(template,root)
     record.write_text(hashlib.sha256(root.read_bytes()).hexdigest()+'\n')
+    from misis_format import format_generated
+    format_generated()
     print('V2 manuscript and figures generated')
 
 if __name__=='__main__':main()
