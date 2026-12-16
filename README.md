@@ -7,6 +7,7 @@
 Фиксированная версия: [paper-v2.3-final](https://github.com/ssldeaf/engineering-networks-robustness/tree/paper-v2.3-final).
 
 - [Статья PDF](article.pdf) и [LaTeX-исходник](article.tex).
+- [Код исследования и запуск](code/README.md): алгоритмы, эксперименты, тесты и пример оценки графа.
 - [Полный комплект исследования](reproducibility/ARTICLE_V2_3_MISIS.zip), включая исходные INP, модели, прогнозы и все 200 повторных обучений.
 - [SHA256 архива](reproducibility/ARTICLE_V2_3_MISIS.sha256.txt).
 - [Исходники для Overleaf](reproducibility/ARTICLE_V2_3_OVERLEAF.zip).
