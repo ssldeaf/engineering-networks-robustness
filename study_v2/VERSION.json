@@ -1,10 +1,10 @@
 {
-  "version": "2.3",
-  "tag": "paper-v2.3-final",
-  "date": "2026-12-15",
+  "version": "2.4",
+  "tag": "paper-v2.4-audit",
+  "date": "2026-12-17",
   "numeric_study_version": "2.1",
   "numeric_study_tag": "paper-v2.1-review",
-  "scope": "Final checklist decisions: Arabic table numbers, precise scope statements, synchronized reports and publication",
+  "scope": "Article evidence and style audit; source hash consistency; original numeric study unchanged",
   "unchanged_numeric_sha256": {
     "study_v2\\results\\baseline_by_family.csv": "805da58f7f1d3d54286feb6fbd99d56f40f687ddb8cc482d4c5e737661728902",
     "study_v2\\results\\baseline_summary.csv": "918e3ab53c3c92fa52792b0424c694f92ad85e673df146ba30c190637359324d",

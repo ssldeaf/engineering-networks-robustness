@@ -10,8 +10,8 @@
   "families": 8,
   "causal_mechanism_established": false,
   "sources": {
-    "model_summary.csv": "b903a52607e871df14efa9c80d99aff420d2175773d405a3056ca28a09013bae",
-    "family_errors.csv": "125eb42cdf0cfde3b9be1ab02ad63210e7409181900cd88d779864ffe890cb8c",
-    "confirmation_contrasts.csv": "3c61a30091efeca5150e461ff5cd929f4f265a25d28773c2b353bde89af33ceb"
+    "model_summary.csv": "9d13b539d22e8277921da9cfb2756d8c0670e93140e672f4844f9d418d53eea0",
+    "family_errors.csv": "199d0f313b67bed594f9f54278e2c6a14642fcac3abfe2136fc6086b060d6ebc",
+    "confirmation_contrasts.csv": "32d64ddd58250f9ec2ab1740502fa1fdf7b6cf24b4e9d1d89ac31462a4337297"
   }
 }

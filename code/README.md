@@ -34,13 +34,13 @@ python code/run.py assess --help
 
 ## Проверка и воспроизведение исследования
 
-Для этих команд нужен [полный архив исследования](../reproducibility/ARTICLE_V2_3_MISIS.zip):
+Для этих команд нужен [полный архив исследования](../reproducibility/ARTICLE_V2_4_MISIS.zip):
 он содержит исходные сети, признаки, модели и все 200 повторных обучений.
-Распакуйте его в отдельный каталог, например `reproductions/paper-v2.3`, затем:
+Распакуйте его в отдельный каталог, например `reproductions/paper-v2.4`, затем:
 
 ```bash
-python code/run.py --study-root reproductions/paper-v2.3 verify
-python code/run.py --study-root reproductions/paper-v2.3 reproduce --from-results
+python code/run.py --study-root reproductions/paper-v2.4 verify
+python code/run.py --study-root reproductions/paper-v2.4 reproduce --from-results
 ```
 
 `verify` проверяет сохранённые результаты. `reproduce --from-results` также

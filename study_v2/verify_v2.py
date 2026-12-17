@@ -98,6 +98,9 @@ def verify(require_article=True):
                  'priority_sensitivity_contrasts.csv','meanfield_grid_audit.csv','control_conditional_contrasts.csv','control_benchmark.csv'):
         check((RESULTS/name).exists(),'complete secondary result '+name)
     if require_article:
+        interpretation=json.loads((RESULTS/'FEATURE_INTERPRETATION.json').read_text(encoding='utf-8'))
+        for name,value in interpretation['sources'].items():
+            check(sha(RESULTS/name)==value,'interpretation source bytes '+name)
         root=HERE.parent/'article.tex';check(root.read_bytes()==(HERE/'article_template.tex').read_bytes(),'root article uses V2 template')
         files=[root]+list(RESULTS.glob('*.tex'));text='\n'.join(x.read_text(encoding='utf-8') for x in files)
         check('—' not in text.replace('Аннотация —','').replace('Ключевые слова —','') and '---' not in text,'no prose em dashes')

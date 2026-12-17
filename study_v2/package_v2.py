@@ -11,6 +11,10 @@ def selected():
     if (ROOT/'build/article.log').exists():paths.append(ROOT/'build/article.log')
     for name in ('core.py','checks.py','run_data.py','fetch_external.py'):
         paths.append(ROOT/'structural_research'/name)
+    for folder in ('code','tools'):
+        if (ROOT/folder).exists():
+            paths.extend(p for p in (ROOT/folder).rglob('*')
+                         if p.is_file() and '__pycache__' not in p.parts)
     ignored={'__pycache__','.pytest_cache','mpl_cache','render','reproductions'}
     for path in HERE.rglob('*'):
         if not path.is_file() or ignored&set(path.relative_to(HERE).parts):continue

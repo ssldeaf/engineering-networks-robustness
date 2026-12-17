@@ -61,4 +61,7 @@ def format_generated():
     (ROOT/'article.tex').write_text(root,encoding='utf-8');(HERE/'article_template.tex').write_text(root,encoding='utf-8')
     (R/'ARTICLE_SOURCE_SHA256.txt').write_text(hashlib.sha256((ROOT/'article.tex').read_bytes()).hexdigest()+'\n')
 
+    from editorial_v24 import apply
+    apply(ROOT)
+
 if __name__=='__main__':format_generated()
