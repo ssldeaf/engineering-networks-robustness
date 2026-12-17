@@ -1,0 +1,33 @@
+{
+  "network": "Net3",
+  "preq": 20,
+  "input_sha256": "ea3e825c4fef0b5cba47fb06301bc85253f18b6364dc96c44d9fb492c40faa52",
+  "scenarios": 116,
+  "validity_mismatches": 0,
+  "max_absolute_loss_difference": 1.4562297895315268e-10,
+  "critical_flag_mismatches": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0
+  },
+  "hydraulic_environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "system": "Windows",
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "libc": " ",
+    "epanet_lib": "epanet22.dll",
+    "epanet_lib_sha256": "87fd7456a0b3ada99938e3e581b487248d9312f87a0e00eef56575169159e01d",
+    "code_sha256": "0c13407306016f0238d9e219d911067178c3a16e1dd9e368093f2ff28fc8aa8c",
+    "code_modules": [
+      "__init__.py",
+      "model.py",
+      "topo.py",
+      "hydraulics.py",
+      "proxies.py",
+      "tda.py",
+      "n1.py"
+    ]
+  }
+}

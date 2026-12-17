@@ -1,0 +1,3 @@
+-r requirements.txt
+wntr==1.5.0
+six>=1.16,<2

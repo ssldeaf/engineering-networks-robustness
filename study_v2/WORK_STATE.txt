@@ -1,5 +1,0 @@
-Current editorial edition: 2.4, 15 December 2026.
-10-page PDF, 5 tables, 3 figures, 22 cited sources.
-MISIS_FORMAT_REVIEW.md records corrections and resolutions of conflicting criteria.
-Numeric study and fitted models remain version 2.1. No new simulations or fits.
-Use the full ARTICLE_V2_4_MISIS.zip archive for saved-result replay.

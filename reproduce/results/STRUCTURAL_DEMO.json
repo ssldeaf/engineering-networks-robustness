@@ -1,0 +1,22 @@
+{
+  "boxes": 19,
+  "boxes_with_source": 5,
+  "isolations": 14,
+  "dropped_boxes": 6,
+  "invalid_isolations": 0,
+  "pipe_scenarios": 85,
+  "cost": 99,
+  "pipes": 116,
+  "savings": 0.14655172413793105,
+  "status_counts": {
+    "critical_certified": 0,
+    "critical": 4,
+    "not_critical": 81,
+    "unknown_invalid": 0,
+    "skipped_by_box": 31
+  },
+  "unknown_invalid_ids": [],
+  "target": "structural_incremental_disconnected_demand",
+  "structural_precomputation": "all single-pipe losses computed before screening",
+  "guarantee": "доказано: пропусков нет (структурная потеря, правило bnd, eps >= 0)"
+}
