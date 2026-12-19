@@ -2,8 +2,6 @@
 
 С. С. Леликов; научный руководитель В. В. Шихеева, НИТУ «МИСиС».
 
-Фиксированная версия: [paper-v2.4.3-ready](https://github.com/ssldeaf/engineering-networks-robustness/tree/paper-v2.4.3-ready).
-
 - [Статья PDF](article.pdf) и [LaTeX-исходник](article.tex).
 - [Код исследования и запуск](code/README.md): алгоритмы, эксперименты, тесты и пример оценки графа.
 - [Полный комплект исследования](reproducibility/ARTICLE_V2_4_3_MISIS.zip), включая исходные INP, модели, прогнозы и все 200 повторных обучений.
