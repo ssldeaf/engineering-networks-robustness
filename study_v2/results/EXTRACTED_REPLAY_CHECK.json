@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Quick replay from the extracted full archive, same Python environment; no repeated model fitting",
+  "independent_machine": false,
+  "tests": 14,
+  "consistency_checks": 2657,
+  "byte_identical_numeric_tables": {
+    "model_summary.csv": true,
+    "confirmation_contrasts.csv": true,
+    "baseline_summary.csv": true,
+    "secondary_MC_contrasts.csv": true,
+    "numeric_audit_contrasts.csv": true,
+    "priority_sensitivity_contrasts.csv": true,
+    "cover_availability.csv": true,
+    "bound_projection_diagnostics.csv": true
+  },
+  "utc": "2026-12-05T15:57:35.334239+00:00"
+}

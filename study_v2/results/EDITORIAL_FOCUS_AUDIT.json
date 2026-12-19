@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Editorial focus on existing feature-utility results",
+  "new_simulations": 0,
+  "new_model_fits": 0,
+  "new_significance_tests": 0,
+  "existing_proof_byte_identical": true,
+  "numeric_tables_unchanged": {
+    "model_summary.csv": true,
+    "confirmation_contrasts.csv": true,
+    "baseline_summary.csv": true,
+    "secondary_MC_contrasts.csv": true,
+    "numeric_audit_contrasts.csv": true,
+    "priority_sensitivity_contrasts.csv": true,
+    "cover_availability.csv": true,
+    "bound_projection_diagnostics.csv": true
+  },
+  "causal_explanation_proved": false,
+  "novelty_score_reassigned": false,
+  "article_pages": 8
+}

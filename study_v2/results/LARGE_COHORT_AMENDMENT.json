@@ -1,0 +1,7 @@
+{
+  "old_sha256": "4fb30db4fb7e66ca3bd68b9e608b1be1c9910dd0d718397ba22195f81b23e9eb",
+  "new_sha256": "f81f76c162b556bcc8cf11c838d371851147d28722e2497eee8ff9d035f1c0d2",
+  "reason": "Align sealed large FLOWER graphs with already specified generation 6; before any large features/labels. Development and confirmation graphs unchanged.",
+  "n_min": 960,
+  "n_max": 3458
+}

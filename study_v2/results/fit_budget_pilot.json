@@ -1,0 +1,8 @@
+{
+  "wall": 2.8784493999992264,
+  "cpu": 2.828125,
+  "ratio": 0.9825168370167494,
+  "rows": 1920,
+  "features": 285,
+  "concurrent_model_jobs": true
+}

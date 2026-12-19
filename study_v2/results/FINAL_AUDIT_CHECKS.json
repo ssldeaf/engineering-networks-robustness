@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "editorial_version": "2.4.1",
+  "citations": 22,
+  "tables": 5,
+  "figures": 3,
+  "official_class_unchanged": true,
+  "source_template_identical": true,
+  "unchanged_numeric_files": 43,
+  "article_sha256": "c004574ed1079dd71b54417aa60026eb4e334e1d8884987f898fd1c14199c6bd",
+  "scope": "Source, template, references, style safeguards and frozen numeric hashes; not a new independent scientific review"
+}

@@ -1,0 +1,16 @@
+{
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "graphs": 32,
+  "q": 0.2,
+  "trajectory": 0,
+  "threads": 1,
+  "initial_features_cached": true,
+  "IO_JIT_excluded": true,
+  "history_modes": [
+    "raw_history_recomputed",
+    "history_features_already_cached"
+  ],
+  "accounting": "Sums measured required extraction stages plus observed prediction call; this favors a selectively optimized ML implementation. The generic state_features function itself extracts all blocks.",
+  "subset_PH_cost": "Conservative complete two-filtration extraction; ROOT/ECC not separately optimized"
+}

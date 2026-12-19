@@ -1,0 +1,111 @@
+STUDY V2: strengthening the existing structural article, 5 December 2026.
+Frozen after topology-only pilots and exact small-graph checks, before V2
+development labels, model fitting or confirmation labels. The V1 results are
+known; this is a prospectively locked confirmation of a revised design, not an
+untouched preregistration of the original project. No particular score/outcome
+is a stopping or selection criterion.
+
+1. Estimand remains the future-only average normalized LCC over ALL remaining
+uniform edge deletions without replacement, n0 fixed, last value 1/n0. Labels:
+development 1024 independent orders/state; confirmation/large/external 4096.
+Independent direct comparators MC1, MC8, MC32, nested only within their own
+32-order stream. Two independent observed trajectories per G0, q=.1,.2,.3;
+history floor(k/3),floor(2k/3). All prefixes remain grouped by original G0.
+
+2. Development: 480 newly generated G0, 60 in each of ER, RGG, WS, GRID, RR,
+BA, bounded random subdivisions of (2,2)-flowers, and Sierpinski gasket graphs.
+The last two are independently sampled subdivisions (edge length 1 or 2), not
+relabelled copies counted as new graphs. Their fixed metric distortion preserves
+the underlying asymptotic dimension, while finite estimates need calibration.
+Generator details in generators.py. Three nominal tiers balanced within family.
+ER/RGG conditioned on LCC. Development actual n<=800.
+
+3. Independent confirmation: 24 new G0/family =192, same distributions. Graph
+files and hashes fixed in advance. No confirmation features, labels or errors
+generated until MODEL_LOCK.json records hashes of all final fitted models and
+FEATURE_SETS.json. Confirmation never selects features or hyperparameters.
+Strict-size external synthetic cohort: 9 new G0/family=72, actual n>800. ER/RGG
+generation conditions on actual n>800, recorded attempts. FLOWER uses a new
+base generation 6; GASKET a new generation 6. This is actual size extrapolation,
+with no overlap in n0 between development and large cohort. New graph counts
+were set from measured pilot costs; no outcome-based sample-size extension.
+
+4. Engineering check: all 35 original directly listed public INPs, plus the
+L-TOWN model inside the directly listed ZIP, from the pinned DiTEC author repo.
+Keep every vertex and separate physical link; simple projection only for graph
+summaries/PH. No n<=1000 selection. Exact endpoint multiset checked with WNTR.
+No claim of a blind physical water-supply validation: this is a purposive set
+of model topologies, and the repository catalogue differs from the paper list.
+
+5. Analytic contribution: lower and upper finite-horizon bounds in PROPOSITION.txt.
+Exhaustive exact rational checks cover all 1094 nonempty simple labelled graphs
+on 2..5 vertices, 334 forest equalities for PAIR second moment, plus multigraph
+examples. Forest pair equality must not be misreported as exact LCC equality.
+Priority not claimed without sufficient literature evidence. All learned
+predictions are projected to [B_low,B_up]. They cannot increase true absolute
+error under a correct bound, but finite MC reference noise is distinguished.
+
+6. Strong C baseline contains all ordinary V1-style summaries plus normalized
+Laplacian lambda2, adjacency spectral radius, max k-core, transitivity, degree
+entropy, shifted efficiency and both analytic bounds. Includes ordinary moments
+of exactly the functions used by PH, including eccentricity constancy. Spectral
+solver failure remains missing with validity flag, never automatic zero.
+
+F contains both original 8-order coloring profiles (ell=2,3,4,6,8,12) and
+maximum-uncovered-mass graph-ball covers (r=1,2,3,4,6,8; box ell=2r+1), four
+tie orders, plus effective slopes and availability flags. Each method's validity
+rule is recorded in features.py. Topology-only pilot showed even known fractals
+can fail a narrow-window R2 rule. Hence profiles, effective slopes, and actual
+asymptotic fractality remain distinct. No bias correction is fitted on outcomes.
+
+T consists of two extended-PH constructions: mean over up to 16 distinct
+uniform-priority roots in each component, and deterministic exact eccentricity.
+Components treated separately, normalization by initial LCC diameter. For each
+construction use 4 diagram types x 4 aggregates, field F2. Roots sampled without
+replacement; a component of size<=16 uses all its vertices exactly. Root counts
+2/8/16/32 compared on 16 disjoint pilot graphs with six priority seeds. Root16
+was chosen as a measured stability/cost compromise, not using robustness labels.
+Eccentricity may be constant on symmetric graphs; record that degeneracy.
+
+7. Feature ladder A0=C; C_H=C+HC; F1=C+F0; F2=F1+Fk; F3=F2+HC; F4=F3+HF;
+T1=C+T0; T2=T1+Tk; T3=T2+HC; T4=T3+HT; J0=C+F0+Fk+T0+Tk+HC;
+J1=J0+HF+HT. Secondary D2 slopes only, B2 profiles only, ROOT root PH only,
+ECC eccentricity PH only. All comparisons retain C, including scalar controls.
+
+8. Ridge alpha=.1,10,1000,100000; HGB leaves=7,15,31, 100 iterations, lr=.05,
+min_samples_leaf=20,l2=1,early_stopping=False. Same tuning budget within learner.
+Imputation/scaling strictly within training. Inner scoring applies the same
+analytic bounds as final scoring. Development nested graph-stratified 5-fold
+with 3 repeats; 3 inner folds. LFO over 8 families, inner LOGO over remaining 7.
+Final tuning uses development-only grouped 5-fold, then all 480 G0. Confirmation
+predictions generated by those locked models only.
+
+9. Eight PRIMARY comparisons, only on the independent confirmation set:
+F1->F2,F3->F4,T1->T2,T3->T4 for BOTH learners. Positive delta=MAE reduction.
+Equal weight G0, first average six states. Family-balanced samples equal sizes.
+Fixed-model paired stratified graph bootstrap 10000 replicates; 95% descriptive
+and Bonferroni 99.375% intervals. Development CV, LFO, strict-size, engineering,
+all initial additions and joint/ablation sets are clearly secondary.
+
+10. Learning uncertainty: 200 paired TWO-SAMPLE graph bootstrap replicates.
+Resample 60 development G0/family and 24 confirmation G0/family with replacement;
+same resamples across features/learners. Duplicates retain original group IDs
+inside inner folds. Refit AND RETUNE the eight primary feature sets for both
+learners, inner grouped 3-fold. Save all held-out predictions/hyperparameters.
+Report percentile 95% and approximate joint max-standardized intervals across
+the 8 contrasts, using empirical SD and 95th quantile of joint maxima. These
+are bootstrap approximations conditional on the fixed family-generating models,
+not finite-sample confidence guarantees. Monte Carlo replication error disclosed.
+
+11. Operational relevance threshold, not hydraulic utility: before opening
+confirmation, freeze delta*=10% of each learner's development CV MAE on A0.
+This is a relative prediction-accuracy criterion. Report improvement interval
+against delta*. Only if the upper simultaneous interval lies below delta* may
+a gain of that size be ruled out WITHIN this generator population/protocol.
+Do not call this universal equivalence or an engineering safety threshold.
+
+12. Cost: sequential warm benchmarks after model jobs, include every feature
+stage and scalar controls, distinguish offline training from per-query costs.
+Full code/environment/data/model hashes, source map and fresh article/PDF.
+No remote publication. Re-assess the original rubric after seeing final evidence;
+method count/sample size alone must not automatically raise the scores.

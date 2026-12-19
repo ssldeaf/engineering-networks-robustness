@@ -1,0 +1,222 @@
+{
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "wntr": "1.5.0",
+  "networks": [
+    {
+      "graph": "external_19 Pipe System",
+      "nodes": 14,
+      "edges": 21,
+      "exact_match": true
+    },
+    {
+      "graph": "external_Anytown",
+      "nodes": 22,
+      "edges": 41,
+      "exact_match": true
+    },
+    {
+      "graph": "external_CTOWN",
+      "nodes": 396,
+      "edges": 444,
+      "exact_match": true
+    },
+    {
+      "graph": "external_EPANET Net 3",
+      "nodes": 97,
+      "edges": 119,
+      "exact_match": true
+    },
+    {
+      "graph": "external_EXN",
+      "nodes": 1893,
+      "edges": 2467,
+      "exact_match": true
+    },
+    {
+      "graph": "external_FFCL-1",
+      "nodes": 112,
+      "edges": 126,
+      "exact_match": true
+    },
+    {
+      "graph": "external_FOWM",
+      "nodes": 45,
+      "edges": 49,
+      "exact_match": true
+    },
+    {
+      "graph": "external_Jilin",
+      "nodes": 28,
+      "edges": 34,
+      "exact_match": true
+    },
+    {
+      "graph": "external_KL",
+      "nodes": 936,
+      "edges": 1274,
+      "exact_match": true
+    },
+    {
+      "graph": "external_L-TOWN_Real",
+      "nodes": 785,
+      "edges": 909,
+      "exact_match": true
+    },
+    {
+      "graph": "external_NPCL-1",
+      "nodes": 339,
+      "edges": 399,
+      "exact_match": true
+    },
+    {
+      "graph": "external_OBCL-1",
+      "nodes": 263,
+      "edges": 289,
+      "exact_match": true
+    },
+    {
+      "graph": "external_RuralNetwork",
+      "nodes": 381,
+      "edges": 476,
+      "exact_match": true
+    },
+    {
+      "graph": "external_WA1",
+      "nodes": 123,
+      "edges": 169,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ZJ",
+      "nodes": 114,
+      "edges": 164,
+      "exact_match": true
+    },
+    {
+      "graph": "external_d-town",
+      "nodes": 407,
+      "edges": 459,
+      "exact_match": true
+    },
+    {
+      "graph": "external_foss_poly_1",
+      "nodes": 37,
+      "edges": 58,
+      "exact_match": true
+    },
+    {
+      "graph": "external_fourteenpipes",
+      "nodes": 12,
+      "edges": 14,
+      "exact_match": true
+    },
+    {
+      "graph": "external_hanoi",
+      "nodes": 32,
+      "edges": 34,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky1",
+      "nodes": 859,
+      "edges": 985,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky10",
+      "nodes": 935,
+      "edges": 1061,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky13",
+      "nodes": 785,
+      "edges": 944,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky14",
+      "nodes": 384,
+      "edges": 553,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky16",
+      "nodes": 798,
+      "edges": 915,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky18",
+      "nodes": 776,
+      "edges": 917,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky2",
+      "nodes": 815,
+      "edges": 1125,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky24_v",
+      "nodes": 290,
+      "edges": 292,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky3",
+      "nodes": 275,
+      "edges": 371,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky4",
+      "nodes": 964,
+      "edges": 1158,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky5",
+      "nodes": 427,
+      "edges": 505,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky6",
+      "nodes": 548,
+      "edges": 647,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky7",
+      "nodes": 485,
+      "edges": 604,
+      "exact_match": true
+    },
+    {
+      "graph": "external_ky8",
+      "nodes": 1332,
+      "edges": 1618,
+      "exact_match": true
+    },
+    {
+      "graph": "external_large",
+      "nodes": 3558,
+      "edges": 4021,
+      "exact_match": true
+    },
+    {
+      "graph": "external_modena",
+      "nodes": 272,
+      "edges": 317,
+      "exact_match": true
+    },
+    {
+      "graph": "external_new_york",
+      "nodes": 20,
+      "edges": 42,
+      "exact_match": true
+    }
+  ]
+}

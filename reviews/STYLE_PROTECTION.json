@@ -1,8 +1,0 @@
-{
-  "schema": "ru-ai-protection/1",
-  "passed": true,
-  "changed": [],
-  "before_sha256": "bdbc1d4817c38ee12afbb9df0febc7ce4a70e73e8a2c337630414bd47a59ab0c",
-  "after_sha256": "517b8eb3d2b649a25d85bab19d7c9f42b9418fc7326a2c2d201a15637edd54ad",
-  "scope": "Supported text invariants; not proof of semantic equivalence or a full TeX parser"
-}

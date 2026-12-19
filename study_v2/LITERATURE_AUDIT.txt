@@ -1,0 +1,141 @@
+Focused evidence review, 5 December 2026.
+Purpose: locate closest methods and establish what the revised article may claim.
+This is a focused narrative review, not a systematic/exhaustive review. One
+reviewer; ranked web results and publisher/author full texts were used. No
+PRISMA counts or universal priority claim are inferred from search ranking.
+
+Executed discovery queries (web search, English):
+  network robustness area under largest connected component shortest path lower bound expected random edge removal connected pairs
+  "network robustness" "bounds" "efficiency" percolation shortest paths
+  network expected connected pairs uniformly random edge failures forest distance robustness formula
+  "network robustness" "persistent" prediction history graph
+  "network robustness" "fractal" prediction machine learning 2025 2026
+  "pair-connected reliability" "shortest" bounds
+  "average" "reliability" "distance" "m+1" graph
+  "The expected number of pairs of connected nodes" Amin Siegrist Slater 1993
+  "New approximations for network reliability" Brown Kolokolnikov Kooij 22215
+  "Network Robustness Prediction: Influence of Training Data Distributions" arxiv
+  "How fragile is your network? More than you think" 2203.13943
+
+Relevant report/study map and permitted use:
+
+1. Brown, Kolokolnikov, Kooij, New approximations for network reliability.
+   Networks 84(1),51–63 (2024), DOI 10.1002/net.22215.
+   Author manuscript "Fast approximations for the reliability of networks" and
+   final article are ONE study, not independent confirmations.
+   Author manuscript https://www.mathstat.dal.ca/~tkolokol/papers/rel7.pdf
+   Final full text https://onlinelibrary.wiley.com/doi/full/10.1002/net.22215
+   Read the edge deletion construction, Eq.2.5/2.6 and relation to average
+   all-terminal reliability. Its stop-at-first-disconnection target differs from
+   the present future LCC-area target. Sequential deletion and integrated
+   reliability are established ideas; neither is claimed as new here.
+
+2. Amin, Siegrist, Slater, The expected number of pairs of connected nodes:
+   Pair-connected reliability. Mathematical and Computer Modelling 17(11),1–11
+   (1993), DOI 10.1016/0895-7177(93)90245-T.
+   https://www.sciencedirect.com/science/article/pii/089571779390245T
+   Publisher metadata/abstract retrieved; full article not fully assessed.
+   Expected connected-pair count is an established reliability observable.
+   Thus the lower-bound derivation is presented for the precise current
+   normalization/failure horizon, with proof, without a first-ever claim.
+
+3. Zhang, Li, Ding, Li, A Graph Transformer-Driven Approach for Network
+   Robustness Learning, arXiv:2306.06913v2, revised 15 April 2024.
+   https://arxiv.org/abs/2306.06913v2
+   Abstract assessed. Learns robustness curves/overall robustness and network
+   types with graph transformers. It is not reproduced in this study. No
+   superiority over NRL-GT or all graph neural networks is claimed.
+
+4. Lou, Wu, Li, Wang, Chen, Network Robustness Prediction: Influence of
+   Training Data Distributions, DOI 10.1109/TNNLS.2023.3269753.
+   Author institutional supplement metadata:
+   https://dataverse.lib.nycu.edu.tw/dataset.xhtml?persistentId=doi:10.57770/FVUZQM
+   Online date 2023 differs from final volume publication year; do not merge
+   duplicate indexing records into separate studies. Full method not reproduced.
+   This work prevents claiming distribution-shift concerns as new discoveries.
+
+5. Song et al. 2005, DOI 10.1038/nature03248; Song et al. 2007,
+   DOI 10.1088/1742-5468/2007/03/P03006. Definitions and graph-coloring idea.
+   Neither source claims universal uselessness of fractal features or ML.
+
+6. Kovacs, Nagy, Molontay 2021, DOI 10.1007/s41109-021-00410-6.
+   https://link.springer.com/article/10.1007/s41109-021-00410-6
+   Algorithm conventions and approximation comparisons. Numerical fidelity
+   of a finite covering slope cannot be assumed from a high log-log R2.
+
+7. Pereira et al.2021 DOI 10.1007/s43069-021-00070-3; Selicato et al.2025
+   DOI 10.1016/j.matcom.2024.12.001. Prior TDA/resilience applications.
+   Primary institutional/publisher abstracts assessed in the prior audit;
+   full experimental replication unavailable. No claim of first TDA in WDN.
+
+8. Cohen-Steiner et al.2009 DOI 10.1007/s10208-008-9027-z and official
+   GUDHI 3.13 documentation https://gudhi.inria.fr/python/latest/simplex_tree_ref.html
+   Ground the use of extended persistence. Exact eccentricity and sampled
+   distance functions are specified independently of the damage-depth parameter.
+
+9. Rozenfeld, Havlin, ben-Avraham 2007 DOI 10.1088/1367-2630/9/6/175.
+   Deterministic flower-family self-similarity. Bounded edge subdivisions are
+   independent random topology samples within a stated family and preserve
+   large-scale metric scaling up to bounded distortion; finite slope estimates
+   are still separately calibrated.
+
+10. DiTEC-WDN DOI 10.1038/s41597-025-06026-0 and author input catalogue at
+    https://github.com/DiTEC-project/DiTEC_WDN_dataset/tree/main/ditec_wdn_dataset/inputs/public
+    Actual downloaded catalogue: 35 direct INP plus one L-TOWN model inside ZIP.
+    Pinned commit/SHA256 in inputs/EXTERNAL_SOURCES.json. The catalogue differs
+    in names from the 36-topology article list; millions of hydraulic scenarios
+    are not counted as independent topologies.
+
+Contribution supported by this evidence: a bounded, reproducible comparison
+for a precisely specified conditional LCC target, independently confirmed on
+new graph draws and strict sizes; explicit finite-horizon bounds and their
+exhaustive validation. Priority and superiority over untested algorithms remain
+unestablished. A new combination of existing tools alone is not a new theory.
+
+Secondary estimator search, 5 December 2026 (after main confirmation opened).
+Queries: control variates network reliability spanning tree; control variates
+network reliability Monte Carlo variance reduction.
+Szechtman R. Control Variates Techniques for Monte Carlo Simulation, WSC2003,
+primary conference PDF https://informs-sim.org/wsc03papers/017.pdf read for the
+standard control-variate formulation and estimated-coefficient limitations.
+Fishman G.S. A Monte Carlo Sampling Plan for Estimating Network Reliability,
+Operations Research34(4),581-594(1986), DOI10.1287/opre.34.4.581: primary publisher
+abstract read. Uses known reliability bounds in variance-reduced estimators for
+terminal-connectivity probabilities; this is a different target from our LCC
+area, but it clearly prevents claiming that bounds or variance reduction for
+network reliability are new. No complete implementation of Fishman was run.
+The spanning-forest pair control is a secondary exploratory construction with
+an independent pilot; neither the control-variate principle nor priority of
+this application is claimed. Weak correlation and setup cost are retained.
+
+Metadata spot-check: GRNTI27.45.17 corresponds to graph theory and28.23.25 to
+learning models/systems (grnti.ru catalogue, checked5Dec2026).
+
+LCC-area grounding, final source review5Dec2026. Schneider et al.2011,
+PNAS108(10),3838-3841, DOI10.1073/pnas.1009440108, primary full text
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3053993/ read, Model section and
+Introducing the Unique Robustness Measure. R averages LCC fractions during
+node removal. Our edge-removal, future-only conditional functional differs;
+the original upper limit0.5 is NOT transferred. No novelty of LCC area claimed.
+Grassia, De Domenico, Mangioni2021, Nature Communications12,5190,
+DOI10.1038/s41467-021-25485-8: publisher abstract/searchable primary preview
+and author arXiv2101.02453 inspected. Learns targeted node dismantling; it is
+not evidence that ML fails to predict uniform edge-deletion continuation.
+Its full implementation was not replicated or compared in our benchmark.
+
+Editorial feature-utility focus,5December2026. No new simulations or fits.
+GUDHI3.13 SimplexTree official documentation: extended_persistence/extend_filtration
+sections checked for lower-star construction and four diagram types.
+Kovacs2021 primary full-text definition and fitting sections checked: finite
+box-covering scaling, algorithm-dependent approximations and scale-window issues.
+New directly relevant primary source: Giudicianni,DiNardo,Greco,Scala2021,
+Water Resources Management35,1197-1210, DOI10.1007/s11269-021-02773-y,
+https://link.springer.com/article/10.1007/s11269-021-02773-y . Publisher abstract,
+introduction and method2.1 assessed. Introduces a community-based fractal
+estimation and Cut-Vulnerability index, related to random pipe disconnection.
+Its algorithm and numerical results were not replicated; no claim that its
+index fails or that our conditional LCC target is the same observable.
+This source supports the existence of prior fractal-WDN vulnerability work.
+Discussion separates descriptor construction, observed prediction gains, and
+a possible nonlinear-feature explanation. Causal mechanism is not established.
+Bibliography reordered by first citation, preserving labels/DOI metadata.

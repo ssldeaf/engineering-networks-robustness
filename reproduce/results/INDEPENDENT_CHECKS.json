@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "snapshot_reachability_checks": 336,
-  "regenerated_coverings": 112,
-  "mixed_graph_small_checks": 18530,
-  "analytic_counterexamples": 2,
-  "seed": 20261217
-}

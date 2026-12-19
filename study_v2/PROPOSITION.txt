@@ -1,0 +1,35 @@
+Finite-horizon graph bounds. A derivation for this study; priority not claimed.
+
+Let the CURRENT multigraph have n fixed vertices and m>=1 eligible edges, all
+uniformly deleted without replacement. Let L be the largest current component,
+d_uv the shortest simple-path length for a currently connected unordered pair.
+Y = (1/m) sum_{h=1}^m E[|LCC(G_h)|/n]. Self-loops do not connect vertices.
+
+LOWER:
+  B_low = 1/n + (2/(n^2 m)) sum_{u<v connected} (m-d_uv)/(d_uv+1).
+
+PROOF. Fix one shortest path for each pair. The probability it survives h
+deletions is C(m-d,h)/C(m,h). Its average over h=1..m is
+(m-d)/(m(d+1)). To see this, give the d chosen edges and the m-d others a uniform
+random permutation: the number of unchosen edges before the first chosen edge
+has mean (m-d)/(d+1) by exchangeability of the d+1 gaps. The number of deletion
+prefixes h>=1 before the first chosen edge is precisely that number.
+Pair survival implies connection, so the resulting pair-connected second moment
+Q_h = sum_i n_i(h)^2/n^2 has mean at least B_low. For every state Q_h<=LCC_h/n,
+because sum_i n_i^2 <= max_i n_i sum_i n_i = LCC_h*n. Hence B_low<=Y.
+For FORESTS every pair has a unique path and B_low is exactly mean E[Q_h],
+but it is still generally a strict LOWER BOUND on the largest-component target Y.
+
+UPPER:
+  a=min(m,L), B_up=[a(a+1)/2+(m-a)L]/(mn).
+After h deletions r=m-h edges remain, so any component has at most r+1 vertices
+and no component can grow above L. Average min(L,r+1)/n for r=0..m-1.
+
+Both bounds use current n and remaining failure count m, not original m0.
+They remain valid with parallel links and loops, when all remaining links are
+eligible. They do NOT automatically apply to pipe-only failures leaving a fixed
+nonfailing subgraph, nonuniform attacks, or removal of vertices.
+
+Validation: exact rational expectations over all nonempty simple graphs with
+2..5 labelled vertices, plus parallel/disconnected/loop cases. No Monte Carlo
+is used to establish the inequalities in these tests.

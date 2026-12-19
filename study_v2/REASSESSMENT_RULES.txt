@@ -1,0 +1,47 @@
+Rubric for reassessment; fixed before confirmation outcomes.
+
+Same nine criteria as V1 (scores 9,8,8,7,6,6,6,9,5; overall7/10).
+Scores judge evidence and study design, not whether ML/TDA wins. Negative or
+uncertain outcomes do not justify hiding a comparison or changing the margin.
+No target score is guaranteed by adding methods or sample count.
+
+Target/estimand: may remain9 if mathematical/label checks pass; no automatic
+increase for larger samples. Structural scope remains explicit.
+
+Leakage/randomness:9 requires a verifiable model lock before confirmation
+generation, grouped inner/outer folds including duplicated bootstrap G0,
+disjoint random streams and no cross-cohort topological duplicates.
+
+Fair comparisons:9 requires strong ordinary/spectral/bound controls, scalar
+function controls, identical tuning/splits, projected scoring and direct MC;
+limitations about untested GNN and information-compressed inputs retained.
+
+Statistics:8 requires independent confirmation and all200 full paired refits
+with inner retuning, conditional and training-sensitive intervals, independent
+reference-precision audit and an honestly defined operational effect margin.
+Approximate bootstrap coverage and fixed-family conditioning prevent a10.
+
+Fractal component:7 requires actual stochastic hierarchical populations,
+two cover algorithms, finite-size controls and explicit rejection/scale-bias
+diagnostics. It cannot reach9 merely by relabelling a finite slope as dB.
+
+TDA:8 requires sampled-root ensembles with measured stability, a deterministic
+second filtration, degeneracy controls, tests and a fresh-priority predictive
+sensitivity check. Interpretation is restricted to these representations.
+
+Transfer:8 requires new graph draws, strictly disjoint actual-size range and
+the full stated public INP catalogue with independent endpoint checks. It is
+not9/10 because the engineering sample remains purposive and structural.
+
+Reproducibility: may remain9 after all data/code/fit hashes, checkpointed refits,
+full/quick runners, tests and rendered PDF. No independent-machine replication
+has been performed, so no automatic10.
+
+Novelty: at most6 without establishing priority or adding a new predictive
+algorithm. A proved and exhaustively checked bound for this functional and an
+honest closest-work comparison can justify6 over the previous benchmark-only5.
+Pair-connected reliability and graph robustness learning are established fields.
+
+If evidence fails these conditions, do not award the proposed higher criterion.
+Overall assessment is an ordinal judgement, not a percent correct or a forecast
+of peer review / thesis defence. Explain each change with actual files/results.

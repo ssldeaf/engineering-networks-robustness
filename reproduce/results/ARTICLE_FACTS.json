@@ -1,8 +1,0 @@
-{
-  "structural_networks": 28,
-  "hydraulic_networks": 24,
-  "hydraulic_validation_networks": 8,
-  "primary_hydraulic_min_percent": 73.76828079298018,
-  "primary_hydraulic_max_percent": 82.13505121555636,
-  "note": "Exact claims are regenerated from CSV; values in prose rounded to one decimal."
-}

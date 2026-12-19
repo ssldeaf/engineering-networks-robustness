@@ -1,0 +1,37 @@
+Secondary estimator experiment, specified after the V2 ML confirmation was
+opened. It does NOT alter any ML method, the eight primary comparisons, or
+their uncertainty analysis. A fresh estimator-only cohort is used.
+
+Question: can an exact spanning-forest pair expectation reduce MC variance for
+the SAME future LCC-area target? The control-variate principle is established;
+no first-ever network reliability control-variate claim is made.
+
+For a fixed spanning forest F of current G, use the same uniform permutation of
+all m failure units. A is the LCC-area in G; Z is the component-square area in F.
+E[Z] is exactly formula B_low with forest path distances and original m. Deleting
+a nonforest edge does not change Z. A BFS forest rooted at maximal degree is
+fixed from G before simulations. For forests F=G, a single DSU tracks both A,Z.
+
+Use beta=cov(A,Z)/var(Z) from 16 INDEPENDENT pilot permutations, clipped [-3,3];
+if varZ<1e-14, beta=0. Estimate Y by mean(A)-beta(mean(Z)-E[Z]) on 32 new orders.
+The pilot and estimation seeds are distinct. Conditional on beta the estimate
+is unbiased. Its variance is [varA+beta^2 varZ-2 beta cov(A,Z)]/32. Estimated beta
+does not guarantee improvement. No projection is used for the unbiasedness test;
+bound-projected accuracy may be reported separately and labelled.
+
+Validation: exact permutation checks on five small graph types and a parallel
+edge example. Fresh cohort: 4 new G0 per each of the 8 families, seed namespace
+91000000. Additional explicit PATH/STAR/uniform-labelled-TREE controls: four
+graphs each at n128/256/400/576, namespace92000000; 44 graphs total. Only q=.2, trajectory0, uniform prefix. Independent reference 65536
+orders. 100 independent repetitions of CV(16+32) and raw MC16,32,64 with a shared estimation stream across methods within a repetition, and new
+independent streams across repetitions; the pilot and reference remain independent. Report MSE, bias, RMSE ratios and variance; no model/setting
+selected by these outcomes. IDs/seeds fixed before reference labels.
+
+Cost: CPU time of one process, not elapsed time under concurrent model jobs;
+report forest/preprocessing setup separately, cold and amortized conditions.
+For forest inputs E[Z] equals the already derived path bound; do not pretend
+that expectation is free when bounds have not yet been calculated. A useful
+variance reduction need not be a cold per-query speedup over cheap raw MC.
+
+If the variance reduction or end-to-end gain is absent, report the failure;
+do not increase sample size or tune beta, roots, budget or family selection.

@@ -1,0 +1,659 @@
+{
+  "source": "https://api.crossref.org/works/10.1109/TCSI.2024.3355091",
+  "checked": "2026-12-19",
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ],
+      "date-time": "2026-11-25T18:38:49Z",
+      "timestamp": 1795631929019,
+      "version": "4.11.3"
+    },
+    "reference-count": 58,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "62103107"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "62103107"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "U23A20331"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "U23A20331"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "name": "National Key Research and Development Program of China",
+        "award": [
+          "2021YFE0193300"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2021YFE0193300"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shanghai Sailing Program",
+        "award": [
+          "21YF1403000"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "21YF1403000"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100007219",
+        "name": "Natural Science Foundation of Shanghai",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "21ZR1404700"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "21ZR1404700"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100007219",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Trans. Circuits Syst. I"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1109/tcsi.2024.3355091",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          30
+        ]
+      ],
+      "date-time": "2024-01-30T18:55:04Z",
+      "timestamp": 1706640904000
+    },
+    "page": "1992-2005",
+    "source": "Crossref",
+    "is-referenced-by-count": 10,
+    "title": [
+      "A Graph Transformer-Driven Approach for Network Robustness Learning"
+    ],
+    "prefix": "10.1109",
+    "volume": "71",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0001-3961-2480",
+        "authenticated-orcid": false,
+        "given": "Yu",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Electronic Engineering, Adaptive Networks and Control Laboratory, School of Information Science and Engineering, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-3777-8663",
+        "authenticated-orcid": false,
+        "given": "Jia",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electronic Engineering, Adaptive Networks and Control Laboratory, School of Information Science and Engineering, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5637-228X",
+        "authenticated-orcid": false,
+        "given": "Jie",
+        "family": "Ding",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electronic Engineering, Adaptive Networks and Control Laboratory, School of Information Science and Engineering, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6482-2535",
+        "authenticated-orcid": false,
+        "given": "Xiang",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Complex Networks and Intelligent Systems, Shanghai Research Institute for Intelligent Autonomous Systems, Tongji University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/9781118718124"
+      },
+      {
+        "key": "ref2",
+        "volume-title": "Complex Network Theory and Its Application",
+        "author": "Wang",
+        "year": "2006"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nature10011"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/ncomms3447"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCSI.2020.2999451"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2016.2612831"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCSI.2016.2583500"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCSI.2021.3133650"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MCAS.2019.2909446"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4931570"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2016.03.013"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep40198"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/RevModPhys.88.035006"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.113.078701"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep01067"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDM.2011.26"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCSI.2018.2821124"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCSII.2019.2908435"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.34133/2019/7857534"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/comnet/cnt010"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0256-307X/32/7/078901"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.physa.2022.127346"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/en8099211"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.86.3682"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1209/0295-5075/78/48001"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ssci.2010.10.003"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0044459"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.90.068701"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jai.2022.100004"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1073/pnas.1009440108"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCSI.2020.2986215"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCYB.2020.3013251"
+      },
+      {
+        "key": "ref33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2021.3071367"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNSE.2021.3107186"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.neunet.2022.10.013"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tcyb.2022.3207878"
+      },
+      {
+        "key": "ref37",
+        "first-page": "2014",
+        "article-title": "Learning convolutional neural networks for graphs",
+        "volume-title": "Proc. 33rd Int. Conf. Mach. Learn.",
+        "author": "Niepert"
+      },
+      {
+        "key": "ref38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1561/2200000096"
+      },
+      {
+        "key": "ref39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3535101"
+      },
+      {
+        "key": "ref40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-01246-5_41"
+      },
+      {
+        "key": "ref41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.48550/ARXIV.1706.03762"
+      },
+      {
+        "key": "ref42",
+        "first-page": "1263",
+        "article-title": "Neural message passing for quantum chemistry",
+        "volume-title": "Proc. Int. Conf. Mach. Learn. (ICML)",
+        "author": "Gilmer"
+      },
+      {
+        "key": "ref43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.18653/v1/D19-1548"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3487553.3524258"
+      },
+      {
+        "key": "ref45",
+        "article-title": "A generalization of transformer networks to graphs",
+        "volume-title": "Proc. AAAI Workshop Deep Learn. Graphs, Methods Appl.",
+        "author": "Dwivedi"
+      },
+      {
+        "key": "ref46",
+        "first-page": "1025",
+        "article-title": "Inductive representation learning on large graphs",
+        "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+        "author": "Hamilton"
+      },
+      {
+        "key": "ref47",
+        "article-title": "Semi-supervised classification with graph convolutional networks",
+        "volume-title": "Proc. Int. Conf. Learn. Represent.",
+        "author": "Kipf"
+      },
+      {
+        "key": "ref48",
+        "article-title": "Graph attention networks",
+        "volume-title": "Proc. Int. Conf. Learn. Represent.",
+        "author": "Veličković"
+      },
+      {
+        "key": "ref49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.18653/v1/2020.emnlp-main.583"
+      },
+      {
+        "key": "ref50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0893-6080(89)90020-8"
+      },
+      {
+        "key": "ref51",
+        "first-page": "13266",
+        "article-title": "Representing long-range context for graph neural networks with global attention",
+        "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+        "volume": "34",
+        "author": "Wu"
+      },
+      {
+        "key": "ref52",
+        "first-page": "794",
+        "article-title": "GradNorm: Gradient normalization for adaptive loss balancing in deep multitask networks",
+        "volume-title": "Proc. Int. Conf. Mach. Learn.",
+        "author": "Chen"
+      },
+      {
+        "key": "ref53",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF02066689"
+      },
+      {
+        "key": "ref54",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.87.278701"
+      },
+      {
+        "key": "ref55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0375-9601(99)00757-4"
+      },
+      {
+        "key": "ref56",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1126/science.286.5439.509"
+      },
+      {
+        "key": "ref57",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.78.036107"
+      },
+      {
+        "key": "ref58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1609/aaai.v33i01.33013558"
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Circuits and Systems I: Regular Papers"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/8919/10510354/10416744.pdf?arnumber=10416744",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          3
+        ]
+      ],
+      "date-time": "2024-05-03T19:20:45Z",
+      "timestamp": 1714764045000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/10416744/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "references-count": 58,
+    "journal-issue": {
+      "issue": "5"
+    },
+    "URL": "https://doi.org/10.1109/tcsi.2024.3355091",
+    "relation": {
+      "has-part": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1109/tcsi.2024.3355091/mm1",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "ISSN": [
+      "1549-8328",
+      "1558-0806"
+    ],
+    "issn-type": [
+      {
+        "value": "1549-8328",
+        "type": "print"
+      },
+      {
+        "value": "1558-0806",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    }
+  }
+}

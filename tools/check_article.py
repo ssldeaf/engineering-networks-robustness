@@ -1,48 +1,69 @@
-"""Check article sources, citations and saved-input provenance without a PDF parser."""
+"""Check the publication source and frozen numeric hashes without ML dependencies."""
+import argparse
+import hashlib
+import json
+import re
 from pathlib import Path
-import hashlib,json,re,csv
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1]
+CLASS_SHA = 'dc9b8a7607f87c452a11111a72dc8a5cc9177cc1f7298e41f0c6499c10ee384c'
 
 
 def expand(text):
-    return re.sub(r'\\input\{([^}]+)\}',lambda m:expand((ROOT/m[1]).read_text(encoding='utf-8')),text)
+    def replace(match):
+        path = (ROOT/match[1]).resolve()
+        assert path.is_relative_to(ROOT)
+        return expand(path.read_text(encoding='utf-8'))
+    return re.sub(r'\\input\{([^}]+)\}', replace, text)
 
 
-def main():
-    text=expand((ROOT/'article.tex').read_text(encoding='utf-8'))
-    first=list(dict.fromkeys(k.strip() for group in re.findall(r'\\cite\{([^}]+)\}',text) for k in group.split(',')))
-    entries=re.findall(r'\\bibitem\{([^}]+)\}',text)
-    assert first==entries and len(entries)==12,'Citation order or missing entries'
-    labels=re.findall(r'\\label\{([^}]+)\}',text)
-    refs=re.findall(r'\\(?:eqref|ref)\{([^}]+)\}',text)
-    assert len(labels)==len(set(labels)) and set(refs)<=set(labels),'Label mismatch'
-    for label in re.findall(r'\\label\{((?:tab|fig):[^}]+)\}',text):
-        assert text.index(r'\ref{'+label+'}')<text.index(r'\label{'+label+'}'),label
-    tables=len(re.findall(r'\\begin\{table\*?\}',text))
-    figures=len(re.findall(r'\\begin\{figure\*?\}',text))
-    assert tables==4 and figures==2
-    body=text.split(r'\begin{document}',1)[1].split(r'\begin{thebibliography}',1)[0]
-    assert not re.search(r'\b(?:мы|нам|нас|нами|наш|наша|наше|наши|нашим|нашими|наших|нашем|нашей)\b',body,re.I)
+def check():
+    root = (ROOT/'article.tex').read_text(encoding='utf-8')
+    text = expand(root)
+    first = list(dict.fromkeys(k.strip() for group in re.findall(r'\\cite\{([^}]+)\}', text) for k in group.split(',')))
+    entries = re.findall(r'\\bibitem\{([^}]+)\}', text)
+    labels = re.findall(r'\\label\{([^}]+)\}', text)
+    refs = re.findall(r'\\(?:eqref|ref)\{([^}]+)\}', text)
+    objects = [label for label in labels if label.startswith(('tab:', 'fig:'))]
+    assert first == entries and len(entries) == 22, 'Citation order or count'
+    assert len(labels) == len(set(labels)), 'Duplicate labels'
+    assert not set(refs)-set(labels), 'Unresolved labels'
+    assert all(0 <= text.find(r'\ref{'+label+'}') < text.find(r'\label{'+label+'}') for label in objects), 'Object before first reference'
+    assert re.findall(r'\\section\{([^}]+)\}', root)[:4] == ['Введение', 'Анализ работ', 'Постановка задачи', 'Решение']
+    assert r'\section{Заключение}' in root
+    assert (ROOT/'article.tex').read_bytes() == (ROOT/'study_v2/article_template.tex').read_bytes(), 'Template drift'
+    assert hashlib.sha256((ROOT/'misisarticle.cls').read_bytes()).hexdigest() == CLASS_SHA, 'Official class modified'
+    body = text.split(r'\begin{document}', 1)[1].split(r'\begin{thebibliography}', 1)[0]
+    assert not re.search(r'\b(?:мы|нам|нас|нами|наш|наша|наше|наши|нашим|нашими|наших|нашем|нашей)\b', body, re.I)
     assert '—' not in body and '---' not in body
-    assert not re.search(r'\[(?:РИС|ДОПОЛНИТЬ):',text)
-    for section in ['Введение','Анализ работ','Постановка задачи','Решение','Заключение']:
-        assert r'\section{'+section+'}' in text
-    inputs=json.loads((ROOT/'reproduce/results/INPUT_SHA256.json').read_text())
-    for name,value in inputs.items():
-        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==value,name
-    with (ROOT/'reproduce/results/summary.csv').open(encoding='utf-8',newline='') as f:
-        rows=list(csv.DictReader(f))
-    main_rows=[r for r in rows if r['cohort']=='hydraulic' and r['group']=='other' and r['target']=='incremental' and r['rule']=='boundary' and float(r['tau'])>=.05]
-    values=[float(r['saving_median_percent']) for r in main_rows]
-    fmt=lambda x:f'{x:.1f}'.replace('.','{,}')
-    literal=fmt(min(values))+'--'+fmt(max(values))
-    assert literal in text,'Headline range differs from data'
-    output=dict(status='PASS',citations=len(entries),tables=tables,figures=figures,
-                input_hashes=len(inputs),headline_range_percent=[min(values),max(values)],
-                article_sha256=hashlib.sha256((ROOT/'article.tex').read_bytes()).hexdigest())
-    (ROOT/'reproduce/results/ARTICLE_CHECKS.json').write_text(json.dumps(output,indent=2),encoding='utf-8')
-    print(json.dumps(output),flush=True)
+    assert '10.1109/TCSI.2024.3355091' in root and 'arxiv.org/abs/2306.06913' not in root
+    version = json.loads((ROOT/'study_v2/VERSION.json').read_text(encoding='utf-8'))
+    wrong = []
+    for relative, expected in version['unchanged_numeric_sha256'].items():
+        path = ROOT/relative.replace('\\', '/')
+        # Git and the replay normalise CSV line endings to LF on every OS.
+        raw = path.read_bytes()
+        if path.suffix == '.csv':
+            raw = raw.replace(b'\r\n', b'\n')
+        if hashlib.sha256(raw).hexdigest() != expected:
+            wrong.append(relative)
+    assert not wrong, wrong
+    return dict(status='PASS', editorial_version=version['version'], citations=len(entries),
+                tables=len(re.findall(r'\\begin\{table\*?\}', text)),
+                figures=len(re.findall(r'\\begin\{figure\*?\}', text)),
+                official_class_unchanged=True, source_template_identical=True,
+                unchanged_numeric_files=len(version['unchanged_numeric_sha256']),
+                article_sha256=hashlib.sha256((ROOT/'article.tex').read_bytes()).hexdigest(),
+                scope='Source, template, references, style safeguards and frozen numeric hashes; not a new independent scientific review')
 
 
-if __name__=='__main__':main()
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--report', type=Path)
+    args = parser.parse_args()
+    result = check()
+    encoded = json.dumps(result, ensure_ascii=False, indent=2)+'\n'
+    if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
+        args.report.write_text(encoded, encoding='utf-8')
+    print(encoded)

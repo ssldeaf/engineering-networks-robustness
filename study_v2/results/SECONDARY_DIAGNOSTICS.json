@@ -1,0 +1,7 @@
+{
+  "MC_adjusted_comparisons": 64,
+  "MC8_positive": 32,
+  "numerical_reference_comparisons": 16,
+  "priority_encodings": 4,
+  "interpretation": "Secondary fixed-model diagnostics; not training-uncertainty intervals."
+}

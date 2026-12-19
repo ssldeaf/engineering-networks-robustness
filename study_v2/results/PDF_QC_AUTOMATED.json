@@ -1,0 +1,17 @@
+{
+  "automated_status": "PASS",
+  "pages": 10,
+  "pdf_sha256": "45e27c9a8b04b3bd8efc1a038205004e73f5854162152e7d9fb6379c02d1aa0a",
+  "log_checks": {
+    "overfull": 0,
+    "undefined_reference": 0,
+    "undefined_control": 0,
+    "missing_character": 0
+  },
+  "replacement_characters": 0,
+  "em_dashes": 2,
+  "prose_em_dashes": 0,
+  "official_class_em_dashes": 2,
+  "rendered_pages": 10,
+  "visual_inspection_required": true
+}

@@ -1,0 +1,23 @@
+{
+  "development_graphs": 480,
+  "confirmation_graphs": 192,
+  "large_graphs": 72,
+  "external_graphs": 36,
+  "development_rows": 2880,
+  "confirmation_rows": 1152,
+  "development_mean_label_SE": 0.0006299882868493389,
+  "confirmation_mean_label_SE": 0.00030423726707166053,
+  "numerical_audit_MAE": 0.00024021883062153582,
+  "development_max_n": 758,
+  "large_min_n": 960,
+  "large_max_n": 3458,
+  "margins": {
+    "Ridge": 0.0009263063034877808,
+    "HGB": 0.0008312957305811449
+  },
+  "joint_positive_contrasts": 1,
+  "operational_status": {
+    "uncertain": 5,
+    "gain_of_operational_size_not_supported": 3
+  }
+}
