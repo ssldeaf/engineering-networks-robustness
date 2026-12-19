@@ -60,7 +60,7 @@ def main():
             ax.plot(r.delta*100,i+.08,'s',color='#b25b00',ms=3)
         ax.axvline(0,color='.45',lw=.8);ax.axvline(float(z.margin.iloc[0])*100,color='#6b4c91',ls=':',lw=1.2)
         ax.set_title(algo+'; порог '+f'{float(z.margin.iloc[0])*100:.5f}'.replace('.',',')+' п.п.',fontsize=9);ax.set_xlabel('Уменьшение MAE, п.п.',fontsize=8);ax.tick_params(labelsize=8);ax.grid(axis='x',alpha=.2)
-    axes[0].set_yticks(range(4),['F1 → F2','F3 → F4','T1 → T2','T3 → T4'],fontsize=9);axes[0].invert_yaxis()
+    axes[0].set_yticks(range(4),['F1, F2','F3, F4','T1, T2','T3, T4'],fontsize=9);axes[0].invert_yaxis()
     from matplotlib.lines import Line2D
     fig.legend(handles=[Line2D([0],[0],color='#1574a5',marker='o',label='Фиксированные модели'),
                         Line2D([0],[0],color='#b25b00',marker='s',ls='--',label='Повторное обучение'),
@@ -89,7 +89,7 @@ def main():
     fig.savefig(RESULTS/'analytic_bounds.pdf');fig.savefig(RESULTS/'analytic_bounds.png',dpi=180);plt.close(fig)
     cal=pd.read_csv(RESULTS/'working_cover_calibration.csv')
     fig,ax=plt.subplots(figsize=(3.35,2.65),layout='constrained')
-    for family,name,marker,col in [('path','Путь','o','#1574a5'),('grid','Решётка','^','#b25b00'),('flower','Flower','D','#287a42'),('gasket','Серпинский','s','#70528a')]:
+    for family,name,marker,col in [('path','Путь','o','#1574a5'),('grid','Решётка','^','#b25b00'),('flower','Цветок','D','#287a42'),('gasket','Серпинский','s','#70528a')]:
         z=cal[(cal.family==family)&cal.color_db.notna()].groupby('n').color_db.agg(['mean','min','max'])
         if len(z):ax.errorbar(z.index,z['mean'],yerr=np.array([z['mean']-z['min'],z['max']-z['mean']]),fmt=marker+'-',
                              color=col,label=name,ms=3,lw=.8,capsize=2)
@@ -211,7 +211,9 @@ def main():
         'С~учётом цены признаков он остаётся предпочтительным способом прямой оценки выбранного функционала. '
         'Польза признаков в~отдельных сжатых прогнозах и~практическая замена симуляции требуют разных выводов.\n')
     (RESULTS/'conclusion_text.tex').write_text(conclusion,encoding='utf-8')
-    root=HERE.parent/'article.tex';template=HERE/'article_template.tex';record=RESULTS/'ARTICLE_SOURCE_SHA256.txt'
+    # The V2.4.1 source is the fixed input to the ordered editorial layers.
+    # article_template.tex remains an exact copy of the final generated source.
+    root=HERE.parent/'article.tex';template=HERE/'article_template_v241.tex';record=RESULTS/'ARTICLE_SOURCE_SHA256.txt'
     allowed={hashlib.sha256(template.read_bytes()).hexdigest()}
     if (HERE/'article_v1.tex').exists():allowed.add(hashlib.sha256((HERE/'article_v1.tex').read_bytes()).hexdigest())
     if record.exists():allowed.add(record.read_text().strip())

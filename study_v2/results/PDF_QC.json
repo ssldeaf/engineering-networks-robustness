@@ -1,7 +1,7 @@
 {
   "automated_status": "PASS",
   "pages": 10,
-  "pdf_sha256": "45e27c9a8b04b3bd8efc1a038205004e73f5854162152e7d9fb6379c02d1aa0a",
+  "pdf_sha256": "ef5aa405fc44f05ea58fb7348261b75699ff192fe4aaaa575e65d5e123be2846",
   "log_checks": {
     "overfull": 0,
     "undefined_reference": 0,
@@ -15,7 +15,7 @@
   "rendered_pages": 10,
   "visual_inspection_required": true,
   "date": "2026-12-19",
-  "editorial_version": "2.4.1",
+  "editorial_version": "2.4.2",
   "visual_status": "PASS",
   "visually_inspected_pages": [
     1,
@@ -30,7 +30,7 @@
     10
   ],
   "visual_reviewer": "assistant, not an independent reviewer",
-  "visual_evidence": "All ten pages inspected in rendered contact sheets; no clipping or overlap",
+  "visual_evidence": "All ten rendered article pages inspected; no clipping or overlap",
   "unchanged_numeric_files": 43,
   "main_results_changed": false,
   "new_simulations": 0,
@@ -39,5 +39,5 @@
     "kernel_tests": 14,
     "consistency_checks": 2660
   },
-  "table_numbering": "Arabic 1-5; final checklist criterion"
+  "table_numbering": "Roman I-V, official class default and latest concrete review criteria"
 }

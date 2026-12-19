@@ -65,5 +65,7 @@ def format_generated():
     apply(ROOT)
     from editorial_v241 import apply as apply_final_audit
     apply_final_audit(ROOT)
+    from editorial_v242 import apply as apply_review_criteria
+    apply_review_criteria(ROOT)
 
 if __name__=='__main__':format_generated()

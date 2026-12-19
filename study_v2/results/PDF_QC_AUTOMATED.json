@@ -1,7 +1,7 @@
 {
   "automated_status": "PASS",
   "pages": 10,
-  "pdf_sha256": "45e27c9a8b04b3bd8efc1a038205004e73f5854162152e7d9fb6379c02d1aa0a",
+  "pdf_sha256": "ef5aa405fc44f05ea58fb7348261b75699ff192fe4aaaa575e65d5e123be2846",
   "log_checks": {
     "overfull": 0,
     "undefined_reference": 0,

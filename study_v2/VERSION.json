@@ -1,10 +1,10 @@
 {
-  "version": "2.4.1",
-  "tag": "paper-v2.4.1-final",
+  "version": "2.4.2",
+  "tag": "paper-v2.4.2-checks",
   "date": "2026-12-19",
   "numeric_study_version": "2.1",
   "numeric_study_tag": "paper-v2.1-review",
-  "scope": "Final editorial corrections to V2.4; numerical study and saved models unchanged",
+  "scope": "Transferred review criteria applied to V2.4.1; numeric results unchanged",
   "unchanged_numeric_sha256": {
     "study_v2\\results\\baseline_by_family.csv": "805da58f7f1d3d54286feb6fbd99d56f40f687ddb8cc482d4c5e737661728902",
     "study_v2\\results\\baseline_summary.csv": "918e3ab53c3c92fa52792b0424c694f92ad85e673df146ba30c190637359324d",
@@ -49,5 +49,6 @@
     "study_v2\\results\\sequential_benchmark.csv": "8671b12a615c4005e6ac6577072f536a670ce952b9f2c32478de367b0fff8124",
     "study_v2\\results\\working_cover_calibration.csv": "290cf58061eef4b7673c99721720d2b505e042d6c7e6498b9554947bfe1372c8",
     "study_v2\\results\\MODEL_LOCK.json": "a1591ad83c7f531b0f0e310fb242d02dad2bcda7821ec884e024459b054cc00d"
-  }
+  },
+  "reproduction_template_sha256": "c004574ed1079dd71b54417aa60026eb4e334e1d8884987f898fd1c14199c6bd"
 }
