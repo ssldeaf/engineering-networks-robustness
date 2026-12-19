@@ -1,10 +1,10 @@
 {
-  "version": "2.4.2",
-  "tag": "paper-v2.4.2-checks",
+  "version": "2.4.3",
+  "tag": "paper-v2.4.3-ready",
   "date": "2026-12-19",
   "numeric_study_version": "2.1",
   "numeric_study_tag": "paper-v2.1-review",
-  "scope": "Transferred review criteria applied to V2.4.1; numeric results unchanged",
+  "scope": "Submission definitions clarified; exact checklist applicability resolved; numerical results unchanged",
   "unchanged_numeric_sha256": {
     "study_v2\\results\\baseline_by_family.csv": "805da58f7f1d3d54286feb6fbd99d56f40f687ddb8cc482d4c5e737661728902",
     "study_v2\\results\\baseline_summary.csv": "918e3ab53c3c92fa52792b0424c694f92ad85e673df146ba30c190637359324d",

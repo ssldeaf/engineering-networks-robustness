@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "editorial_version": "2.4.2",
+  "editorial_version": "2.4.3",
   "citations": 22,
   "tables": 5,
   "figures": 3,
@@ -11,6 +11,6 @@
   "arrow_labels": 0,
   "colon_before_displayed_formula": 0,
   "unchanged_numeric_files": 43,
-  "article_sha256": "6eec74300c5f1d4b55382157f0dfc5a430bf15ec0101366c4cee40646c3f7d73",
+  "article_sha256": "ab4a893a6bb058beeb0c482ed57516eea6abfe5ac3ac0826b7771f0671edfd1a",
   "scope": "Source, template, references, style safeguards and frozen numeric hashes; not a new independent scientific review"
 }
