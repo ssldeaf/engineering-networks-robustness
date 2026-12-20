@@ -39,7 +39,7 @@ def format_generated():
     # Preserve the full interval endpoints in the existing interval table.
     s=pd.read_csv(R/'model_summary.csv'); b=pd.read_csv(R/'baseline_summary.csv')
     fmt=lambda x:f'{x:.5f}'.replace('.','{,}')
-    lines=[r'\begin{table}[!htbp]',r'\centering\footnotesize',r'\caption{MAE прямых способов и лучший наблюдаемый регрессионный вариант в каждой проверке. Минимумы моделей описательные.}',r'\label{tab:baselines}',r'\begin{tabular}{lrrr}',r'\toprule',r'Способ & Контроль & Размер & INP \\',r'\midrule']
+    lines=[r'\begin{table}[!htbp]',r'\centering\footnotesize',r'\caption{MAE прямых способов и лучший наблюдаемый регрессионный вариант в каждой проверке. Минимумы моделей описательные.}',r'\label{tab:baselines}',r'\begin{tabular}{lrrr}',r'\toprule',r'Способ & Контроль & Размер & Инж. \\',r'\midrule']
     for name,label in [('mc8','MC8'),('mc32','MC32'),('meanfield','По степеням')]:
         vals=[float(b[(b.cohort==c)&(b.method==name)].MAE.iloc[0]) for c in ['confirmation','large','external']]
         lines.append(label+' & '+' & '.join(map(fmt,vals))+r' \\')

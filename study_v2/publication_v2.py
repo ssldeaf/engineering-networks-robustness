@@ -44,7 +44,7 @@ def main():
     lines=[r'\begin{table*}[t]',r'\centering\footnotesize',
       r'\caption{MAE для $Y_k$ в единицах доли вершин: обучающая CV, независимый контроль, строгий перенос по размеру и 36 инженерных топологий. Числа являются средними по исходным графам. R обозначает Ridge, H обозначает HGB. Показана вся основная лестница признаков.}',
       r'\label{tab:models}',r'\begin{tabular}{lrrrrrrrr}',r'\toprule',
-      r'Набор & CV R & CV H & Контроль R & Контроль H & Размер R & Размер H & INP R & INP H \\',r'\midrule']
+      r'Набор & CV R & CV H & Контроль R & Контроль H & Размер R & Размер H & Инж. R & Инж. H \\',r'\midrule']
     for s in ('A0','C_H','F1','F2','F3','F4','T1','T2','T3','T4','J0','J1'):
         vals=[value(mode,algo,s) for mode in ('CV','CONFIRMATION','LARGE','EXTERNAL') for algo in ('Ridge','HGB')]
         lines.append(label(s)+' & '+' & '.join(num(v) for v in vals)+r' \\')
@@ -59,12 +59,12 @@ def main():
             ax.hlines(i+.08,r.refit_max_low*100,r.refit_max_high*100,color='#b25b00',ls='--',lw=1.5)
             ax.plot(r.delta*100,i+.08,'s',color='#b25b00',ms=3)
         ax.axvline(0,color='.45',lw=.8);ax.axvline(float(z.margin.iloc[0])*100,color='#6b4c91',ls=':',lw=1.2)
-        ax.set_title(algo+'; порог '+f'{float(z.margin.iloc[0])*100:.5f}'.replace('.',',')+' п.п.',fontsize=9);ax.set_xlabel('Уменьшение MAE, п.п.',fontsize=8);ax.tick_params(labelsize=8);ax.grid(axis='x',alpha=.2)
+        ax.set_title(algo+'; порог '+f'{float(z.margin.iloc[0])*100:.5f}'.replace('.',',')+' п.п.',fontsize=9);ax.set_xlabel('Уменьшение средней абсолютной ошибки, п.п.',fontsize=8);ax.tick_params(labelsize=8);ax.grid(axis='x',alpha=.2)
     axes[0].set_yticks(range(4),['F1, F2','F3, F4','T1, T2','T3, T4'],fontsize=9);axes[0].invert_yaxis()
     from matplotlib.lines import Line2D
     fig.legend(handles=[Line2D([0],[0],color='#1574a5',marker='o',label='Фиксированные модели'),
                         Line2D([0],[0],color='#b25b00',marker='s',ls='--',label='Повторное обучение'),
-                        Line2D([0],[0],color='#6b4c91',ls=':',label='Порог 10% CV-ошибки')],loc='outside lower center',ncol=3,fontsize=7)
+                        Line2D([0],[0],color='#6b4c91',ls=':',label='Порог: 10 % ошибки перекрёстной проверки')],loc='outside lower center',ncol=3,fontsize=7)
     fig.savefig(RESULTS/'confirmation_effects.pdf');fig.savefig(RESULTS/'confirmation_effects.png',dpi=180);plt.close(fig)
     # Numeric counterpart to the figure; every entry comes from the same saved CSV.
     lines=[r'\begin{table*}[t]',r'\centering\footnotesize',
