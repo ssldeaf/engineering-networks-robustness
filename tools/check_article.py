@@ -39,8 +39,9 @@ def check():
     assert hashlib.sha256((ROOT/'misisarticle.cls').read_bytes()).hexdigest() == CLASS_SHA, 'Official class modified'
     body = text.split(r'\begin{document}', 1)[1].split(r'\begin{thebibliography}', 1)[0]
     assert not re.search(r'\b(?:мы|нам|нас|нами|наш|наша|наше|наши|нашим|нашими|наших|нашем|нашей)\b', body, re.I)
-    # English is allowed only inside the glosses "(с~англ. ...)" that introduce an abbreviation.
-    plain = re.sub(r'\(с~англ\.[^()]*\)', '', body)
+    # English is allowed only inside the glosses "(c~англ. ...)" that introduce an abbreviation.
+    # The reviewer requires the Latin letter c here (item 6.14).
+    plain = re.sub(r'\(c~англ\.[^()]*\)', '', body)
     assert not re.search(r'\b(?:PH|TDA|ML|Ordinary|Relative|Extended|persistent|Histogram)\b', plain), 'Unnecessary English insertions'
     assert '—' not in body and '---' not in body
     assert '10.1109/TCSI.2024.3355091' in root and 'arxiv.org/abs/2306.06913' not in root
